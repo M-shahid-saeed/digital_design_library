@@ -1,0 +1,15 @@
+E:/tasks/barell_shift/barrel_shifter.sv {1 {vlog -work work -sv -stats=none E:/tasks/barell_shift/barrel_shifter.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module barrel_shifter
+
+Top level modules:
+	barrel_shifter
+
+} {} {}} E:/tasks/barell_shift/barrel_shifter_tb.sv {1 {vlog -work work -sv -stats=none E:/tasks/barell_shift/barrel_shifter_tb.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module barrel_shifter_tb
+
+Top level modules:
+	barrel_shifter_tb
+
+} {} {}}

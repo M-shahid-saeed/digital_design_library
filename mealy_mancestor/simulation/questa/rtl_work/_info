@@ -1,0 +1,102 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2024.3 2024.09, Sep 10 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dE:/mealy_mancestor/simulation/questa
+T_opt
+!s110 1766469427
+V?M`8JoC3F;gO?X@EBK]J_1
+04 17 4 work mealy_mancestortb fast 0
+=1-7470fd1caea3-694a2f32-34e-330c
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM10U3 
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2024.3;79
+vmealy_mancestor
+2E:/mealy_mancestor/mealy_mancestor.sv
+Z3 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z4 !s110 1766469425
+!i10b 1
+!s100 EGg1RXIl:b5B[i900OQaa2
+IOAceei:^`WW:3nDdmO6Xi2
+S1
+R1
+w1766469153
+8E:/mealy_mancestor/mealy_mancestor.sv
+FE:/mealy_mancestor/mealy_mancestor.sv
+!i122 1
+L0 1 54
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2024.3;79
+r1
+!s85 0
+31
+Z7 !s108 1766469425.000000
+!s107 E:/mealy_mancestor/mealy_mancestor.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+E:/mealy_mancestor|E:/mealy_mancestor/mealy_mancestor.sv|
+!i113 0
+Z8 o-sv -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z9 !s92 -sv -work work +incdir+E:/mealy_mancestor -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vmealy_mancestortb
+2E:/mealy_mancestor/mealy_mancestortb.sv
+R3
+R4
+!i10b 1
+!s100 hYBdchHh]Df@CS`YSeB^Z1
+I^:48eNNCG<2bbb?EUUSB^2
+S1
+R1
+w1766469188
+8E:/mealy_mancestor/mealy_mancestortb.sv
+FE:/mealy_mancestor/mealy_mancestortb.sv
+!i122 2
+L0 3 61
+R5
+R6
+r1
+!s85 0
+31
+R7
+!s107 E:/mealy_mancestor/mealy_mancestortb.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+E:/mealy_mancestor|E:/mealy_mancestor/mealy_mancestortb.sv|
+!i113 0
+R8
+R9
+R2
+vpll_down
+2E:/mealy_mancestor/pll_down_sim/pll_down.vo
+R4
+!i10b 1
+!s100 oBR7M88Yom[NFQ=@kggH<3
+IcXdziE?@8`8zYmVoiI2^T3
+R1
+w1766424343
+8E:/mealy_mancestor/pll_down_sim/pll_down.vo
+FE:/mealy_mancestor/pll_down_sim/pll_down.vo
+!i122 0
+L0 32 264
+R5
+R6
+r1
+!s85 0
+31
+R7
+!s107 E:/mealy_mancestor/pll_down_sim/pll_down.vo|
+!s90 -reportprogress|300|E:/mealy_mancestor/pll_down_sim/pll_down.vo|
+!i113 0
+o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2

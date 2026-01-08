@@ -1,0 +1,79 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2024.3 2024.09, Sep 10 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dE:/tasks/quartus/priority_encoder_8to3_parallel_pipe/simulation/questa
+T_opt
+!s110 1766486662
+VzWiEY9j]LnB8^7gNlS5]H3
+04 38 4 work priority_encoder_8to3_parallel_pipe_tb fast 0
+=1-7470fd1caea3-694a7285-112-27f0
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM10U2 
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2024.3;79
+vpriority_encoder_8to3_parallel_pipe
+2E:/tasks/quartus/priority_encoder_8to3_parallel_pipe/priority_encoder_8to3_parallel_pipe.sv
+Z3 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+!s110 1766486659
+!i10b 1
+!s100 K5h=]3Be;d<=M0hKjGSPX2
+IB]_f9D<_Ra9QZHB5Va@ne1
+S1
+R1
+w1766486122
+8E:/tasks/quartus/priority_encoder_8to3_parallel_pipe/priority_encoder_8to3_parallel_pipe.sv
+FE:/tasks/quartus/priority_encoder_8to3_parallel_pipe/priority_encoder_8to3_parallel_pipe.sv
+!i122 0
+Z4 L0 1 43
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2024.3;79
+r1
+!s85 0
+31
+!s108 1766486659.000000
+!s107 E:/tasks/quartus/priority_encoder_8to3_parallel_pipe/priority_encoder_8to3_parallel_pipe.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+E:/tasks/quartus/priority_encoder_8to3_parallel_pipe|E:/tasks/quartus/priority_encoder_8to3_parallel_pipe/priority_encoder_8to3_parallel_pipe.sv|
+!i113 0
+Z7 o-sv -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z8 !s92 -sv -work work +incdir+E:/tasks/quartus/priority_encoder_8to3_parallel_pipe -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vpriority_encoder_8to3_parallel_pipe_tb
+2E:/tasks/quartus/priority_encoder_8to3_parallel_pipe/priority_encoder_8to3_parallel_pipe_tb.sv
+R3
+!s110 1766486660
+!i10b 1
+!s100 B4]nJ@EQR@blZKC_@LA^h0
+I:5oRY^=W=cn_zkSWB?gza3
+S1
+R1
+w1766486265
+8E:/tasks/quartus/priority_encoder_8to3_parallel_pipe/priority_encoder_8to3_parallel_pipe_tb.sv
+FE:/tasks/quartus/priority_encoder_8to3_parallel_pipe/priority_encoder_8to3_parallel_pipe_tb.sv
+!i122 1
+R4
+R5
+R6
+r1
+!s85 0
+31
+!s108 1766486660.000000
+!s107 E:/tasks/quartus/priority_encoder_8to3_parallel_pipe/priority_encoder_8to3_parallel_pipe_tb.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+E:/tasks/quartus/priority_encoder_8to3_parallel_pipe|E:/tasks/quartus/priority_encoder_8to3_parallel_pipe/priority_encoder_8to3_parallel_pipe_tb.sv|
+!i113 0
+R7
+R8
+R2

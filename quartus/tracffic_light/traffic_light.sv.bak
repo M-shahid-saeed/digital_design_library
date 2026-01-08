@@ -1,0 +1,27 @@
+module traffic_light(
+input logic clk,rst,
+output logic r,y,g);
+
+typedef enum logic [2:0] {S0,S1,S2,S3,S4,S5,S6,S7} state_t;
+state_t s,ns;
+
+always_comb begin
+case(s)
+S0: begin ns=S1; {r,y,g}=3'b100; end
+S1: begin ns=S2; {r,y,g}=3'b100; end
+S2: begin ns=S3; {r,y,g}=3'b100; end
+S3: begin ns=S4; {r,y,g}=3'b110; end
+S4: begin ns=S5; {r,y,g}=3'b001; end
+S5: begin ns=S6; {r,y,g}=3'b001; end
+S6: begin ns=S7; {r,y,g}=3'b001; end
+S7: begin ns=S0; {r,y,g}=3'b010; end
+default: begin ns=S0; {r,y,g}=3'b100; end
+endcase
+end
+
+always_ff @(posedge clk or posedge rst) begin
+if(rst) s <= S0;
+else s <= ns;
+end
+
+endmodule

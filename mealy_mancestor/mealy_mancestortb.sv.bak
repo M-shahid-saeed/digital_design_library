@@ -1,0 +1,57 @@
+`timescale 1ns/1ps
+module mealy_mancestortb();
+logic clk;
+logic i;
+logic rst;
+logic w;
+
+integer pass_cnt=0;
+integer fail_cnt=0;
+
+mealy_mancestor dut(
+.clk(clk),
+.i(i),
+.rst(rst),
+.w(w)
+);
+
+initial begin
+clk=0;
+forever #25 clk=~clk;
+end
+
+task automatic run_time(
+input logic ip,
+input logic expected
+);
+i=ip;
+@(posedge clk);
+if(w==expected)begin
+$display("you are pass : %0d",pass_cnt);
+pass_cnt++;
+end
+else begin
+$display("you are fail : %0d",fail_cnt);
+fail_cnt++;
+end
+endtask
+
+initial begin
+rst=1;
+i=0;
+#10;
+rst=0;
+
+run_time(1'b0,1'b0);
+run_time(1'b1,1'b1);
+run_time(1'b0,1'b0);
+run_time(1'b1,1'b1);
+
+#50;
+$display("total pass = %0d",pass_cnt);
+$display("total fail = %0d",fail_cnt);
+$finish;
+end
+
+endmodule
+```

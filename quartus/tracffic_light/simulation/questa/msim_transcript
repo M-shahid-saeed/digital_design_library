@@ -1,0 +1,150 @@
+# Reading pref.tcl
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 win64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# do traffic_light_run_msim_rtl_systemverilog.do
+# if ![file isdirectory traffic_light_iputf_libs] {
+# 	file mkdir traffic_light_iputf_libs
+# }
+# 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work rtl_work 
+# Copying c:/intelfpga_lite/24.1std/questa_fse/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+###### Libraries for IPUTF cores 
+###### End libraries for IPUTF cores 
+###### MIF file copy and HDL compilation commands for IPUTF cores 
+# 
+# 
+# vlog "E:/tasks/quartus/tracffic_light/pll_sim/pll.vo"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 14:47:32 on Dec 24,2025
+# vlog -reportprogress 300 E:/tasks/quartus/tracffic_light/pll_sim/pll.vo 
+# -- Compiling module pll
+# 
+# Top level modules:
+# 	pll
+# End time: 14:47:32 on Dec 24,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -sv -work work +incdir+E:/tasks/quartus/tracffic_light {E:/tasks/quartus/tracffic_light/traffic_light.sv}
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 14:47:32 on Dec 24,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+E:/tasks/quartus/tracffic_light" E:/tasks/quartus/tracffic_light/traffic_light.sv 
+# -- Compiling module traffic_light
+# 
+# Top level modules:
+# 	traffic_light
+# End time: 14:47:32 on Dec 24,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -sv -work work +incdir+E:/tasks/quartus/tracffic_light {E:/tasks/quartus/tracffic_light/traffic_light_tb.sv}
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 14:47:33 on Dec 24,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+E:/tasks/quartus/tracffic_light" E:/tasks/quartus/tracffic_light/traffic_light_tb.sv 
+# -- Compiling module traffic_light_tb
+# 
+# Top level modules:
+# 	traffic_light_tb
+# End time: 14:47:33 on Dec 24,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs="+acc"  traffic_light_tb
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=""+acc"" traffic_light_tb 
+# Start time: 14:47:34 on Dec 24,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2685) [TFMPC] - Too few port connections for 'pll_altera_pll_altera_pll_i_639'.  Expected 26, found 5.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'zdbfbclk'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'cascade_out'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'extclk_out'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'loaden'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'lvds_clk'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'phout'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'clkbad'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'activeclk'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'reconfig_from_pll'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'phase_done'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'fboutclk'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'cclk'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'adjpllin'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'extswitch'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'reconfig_to_pll'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'cntsel'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'scanclk'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'num_phase_shifts'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'updn'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'phase_en'.
+# ** Warning: E:/tasks/quartus/tracffic_light/pll_sim/pll.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'refclk1'.
+# ** Note: (vopt-143) Recognized 1 FSM in module "traffic_light(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "dps_extra_kick(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=23.
+# Loading sv_std.std
+# Loading work.traffic_light_tb(fast)
+# Loading work.traffic_light(fast)
+# Loading work.pll(fast)
+# Loading altera_lnsim_ver.altera_lnsim_functions(fast)
+# Loading altera_lnsim_ver.altera_pll(fast)
+# Loading altera_lnsim_ver.dps_extra_kick(fast)
+# Loading altera_lnsim_ver.dprio_init(fast)
+# Loading altera_lnsim_ver.altera_generic_pll_functions(fast)
+# Loading altera_lnsim_ver.generic_pll(fast)
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+# Info: =================================================
+# Info:           Generic PLL Summary
+# Info: =================================================
+# Time scale of (traffic_light_tb.uut.pll1.pll_altera_pll_altera_pll_i_639.new_model.gpll.no_need_to_gen) is  1ps /  1ps
+# Info: hierarchical_name = traffic_light_tb.uut.pll1.pll_altera_pll_altera_pll_i_639.new_model.gpll.no_need_to_gen
+# Info: reference_clock_frequency = 50.0 MHz
+# Info: output_clock_frequency = 10 MHZ
+# Info: phase_shift = 0 ps
+# Info: duty_cycle = 50
+# Info: sim_additional_refclk_cycles_to_lock = 0
+# Info: output_clock_high_period = 50000.000000
+# Info: output_clock_low_period = 50000.000000
+# Time	 RST	 R Y G 	 State Interpretation
+# 200000	 0	 1 0 0
+# 410000	 0	 1 1 0
+# 510000	 0	 0 0 1
+# 810000	 0	 0 1 0
+# 910000	 0	 1 0 0
+# 1210000	 0	 1 1 0
+# 1310000	 0	 0 0 1
+# 1610000	 0	 0 1 0
+# 1710000	 0	 1 0 0
+# 2010000	 0	 1 1 0
+# 2110000	 0	 0 0 1
+# Simulation Finished
+# ** Note: $finish    : E:/tasks/quartus/tracffic_light/traffic_light_tb.sv(43)
+#    Time: 2200 ns  Iteration: 0  Instance: /traffic_light_tb
+# 1
+# Break in Module traffic_light_tb at E:/tasks/quartus/tracffic_light/traffic_light_tb.sv line 43
+add wave -position insertpoint sim:/traffic_light_tb/uut/pll1/*
+run
+run
+run
+# End time: 15:56:58 on Dec 24,2025, Elapsed time: 1:09:24
+# Errors: 0, Warnings: 23

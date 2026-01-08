@@ -1,0 +1,61 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vadder32
+Z0 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+!s110 1766001754
+!i10b 1
+!s100 ^Cmj1b7b2oHKzf:@_?HQV2
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I@Pf:]G1AJ9DX3KT[kK7e63
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+S1
+Z3 dE:/32_bit
+w1765997931
+8E:/32_bit/adder32 .sv
+FE:/32_bit/adder32 .sv
+!i122 9
+L0 1 18
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1766001754.000000
+!s107 E:/32_bit/adder32 .sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|E:/32_bit/adder32 .sv|
+!i113 1
+Z6 o-work work -sv
+Z7 tCvgOpt 0
+vadder32_tb
+R0
+!s110 1766001755
+!i10b 1
+!s100 0AT<3[F3[B9z?iCV=MKcM3
+R1
+IhX5=9633QcUl]lJj?bKRh1
+R2
+S1
+R3
+w1766001751
+8E:/32_bit/adder32_tb.sv
+FE:/32_bit/adder32_tb.sv
+!i122 10
+L0 2 65
+R4
+r1
+!s85 0
+31
+R5
+!s107 E:/32_bit/adder32_tb.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|E:/32_bit/adder32_tb.sv|
+!i113 1
+R6
+R7

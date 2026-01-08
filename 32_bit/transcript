@@ -1,0 +1,4080 @@
+# Reading pref.tcl
+# OpenFile E:/tasks/32_bit/adder32_tb.sv
+vsim -gui work.adder32_tb
+# vsim -gui work.adder32_tb 
+# Start time: 00:58:11 on Dec 22,2025
+# Loading sv_std.std
+# Loading work.adder32_tb
+# Loading work.adder32
+add wave -position insertpoint sim:/adder32_tb/*
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: hbc  Hostname: SHAHID  ProcessID: 11768
+#           Attempting to use alternate WLF file "./wlft1yk834".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft1yk834
+run -all
+# fail
+# no:          1
+# fail
+# no:          2
+# fail
+# no:          3
+# fail
+# no:          4
+# fail
+# no:          5
+# fail
+# no:          6
+# fail
+# no:          7
+# fail
+# no:          8
+# fail
+# no:          9
+# fail
+# no:         10
+# fail
+# no:         11
+# fail
+# no:         12
+# fail
+# no:         13
+# fail
+# no:         14
+# fail
+# no:         15
+# fail
+# no:         16
+# fail
+# no:         17
+# fail
+# no:         18
+# fail
+# no:         19
+# fail
+# no:         20
+# fail
+# no:         21
+# fail
+# no:         22
+# fail
+# no:         23
+# fail
+# no:         24
+# fail
+# no:         25
+# fail
+# no:         26
+# fail
+# no:         27
+# fail
+# no:         28
+# fail
+# no:         29
+# fail
+# no:         30
+# fail
+# no:         31
+# fail
+# no:         32
+# fail
+# no:         33
+# fail
+# no:         34
+# fail
+# no:         35
+# fail
+# no:         36
+# fail
+# no:         37
+# fail
+# no:         38
+# fail
+# no:         39
+# fail
+# no:         40
+# fail
+# no:         41
+# fail
+# no:         42
+# fail
+# no:         43
+# fail
+# no:         44
+# fail
+# no:         45
+# fail
+# no:         46
+# fail
+# no:         47
+# fail
+# no:         48
+# fail
+# no:         49
+# fail
+# no:         50
+# fail
+# no:         51
+# fail
+# no:         52
+# fail
+# no:         53
+# fail
+# no:         54
+# fail
+# no:         55
+# fail
+# no:         56
+# fail
+# no:         57
+# fail
+# no:         58
+# fail
+# no:         59
+# fail
+# no:         60
+# fail
+# no:         61
+# fail
+# no:         62
+# fail
+# no:         63
+# fail
+# no:         64
+# fail
+# no:         65
+# fail
+# no:         66
+# fail
+# no:         67
+# fail
+# no:         68
+# fail
+# no:         69
+# fail
+# no:         70
+# fail
+# no:         71
+# fail
+# no:         72
+# fail
+# no:         73
+# fail
+# no:         74
+# fail
+# no:         75
+# fail
+# no:         76
+# fail
+# no:         77
+# fail
+# no:         78
+# fail
+# no:         79
+# fail
+# no:         80
+# fail
+# no:         81
+# fail
+# no:         82
+# fail
+# no:         83
+# fail
+# no:         84
+# fail
+# no:         85
+# fail
+# no:         86
+# fail
+# no:         87
+# fail
+# no:         88
+# fail
+# no:         89
+# fail
+# no:         90
+# fail
+# no:         91
+# fail
+# no:         92
+# fail
+# no:         93
+# fail
+# no:         94
+# fail
+# no:         95
+# fail
+# no:         96
+# fail
+# no:         97
+# fail
+# no:         98
+# fail
+# no:         99
+# fail
+# no:        100
+# fail
+# no:        101
+# fail
+# no:        102
+# fail
+# no:        103
+# fail
+# no:        104
+# fail
+# no:        105
+# fail
+# no:        106
+# fail
+# no:        107
+# fail
+# no:        108
+# fail
+# no:        109
+# fail
+# no:        110
+# fail
+# no:        111
+# fail
+# no:        112
+# fail
+# no:        113
+# fail
+# no:        114
+# fail
+# no:        115
+# fail
+# no:        116
+# fail
+# no:        117
+# fail
+# no:        118
+# fail
+# no:        119
+# fail
+# no:        120
+# fail
+# no:        121
+# fail
+# no:        122
+# fail
+# no:        123
+# fail
+# no:        124
+# fail
+# no:        125
+# fail
+# no:        126
+# fail
+# no:        127
+# fail
+# no:        128
+# fail
+# no:        129
+# fail
+# no:        130
+# fail
+# no:        131
+# fail
+# no:        132
+# fail
+# no:        133
+# fail
+# no:        134
+# fail
+# no:        135
+# fail
+# no:        136
+# fail
+# no:        137
+# fail
+# no:        138
+# fail
+# no:        139
+# fail
+# no:        140
+# fail
+# no:        141
+# fail
+# no:        142
+# fail
+# no:        143
+# fail
+# no:        144
+# fail
+# no:        145
+# fail
+# no:        146
+# fail
+# no:        147
+# fail
+# no:        148
+# fail
+# no:        149
+# fail
+# no:        150
+# fail
+# no:        151
+# fail
+# no:        152
+# fail
+# no:        153
+# fail
+# no:        154
+# fail
+# no:        155
+# fail
+# no:        156
+# fail
+# no:        157
+# fail
+# no:        158
+# fail
+# no:        159
+# fail
+# no:        160
+# fail
+# no:        161
+# fail
+# no:        162
+# fail
+# no:        163
+# fail
+# no:        164
+# fail
+# no:        165
+# fail
+# no:        166
+# fail
+# no:        167
+# fail
+# no:        168
+# fail
+# no:        169
+# fail
+# no:        170
+# fail
+# no:        171
+# fail
+# no:        172
+# fail
+# no:        173
+# fail
+# no:        174
+# fail
+# no:        175
+# fail
+# no:        176
+# fail
+# no:        177
+# fail
+# no:        178
+# fail
+# no:        179
+# fail
+# no:        180
+# fail
+# no:        181
+# fail
+# no:        182
+# fail
+# no:        183
+# fail
+# no:        184
+# fail
+# no:        185
+# fail
+# no:        186
+# fail
+# no:        187
+# fail
+# no:        188
+# fail
+# no:        189
+# fail
+# no:        190
+# fail
+# no:        191
+# fail
+# no:        192
+# fail
+# no:        193
+# fail
+# no:        194
+# fail
+# no:        195
+# fail
+# no:        196
+# fail
+# no:        197
+# fail
+# no:        198
+# fail
+# no:        199
+# fail
+# no:        200
+# fail
+# no:        201
+# fail
+# no:        202
+# fail
+# no:        203
+# fail
+# no:        204
+# fail
+# no:        205
+# fail
+# no:        206
+# fail
+# no:        207
+# fail
+# no:        208
+# fail
+# no:        209
+# fail
+# no:        210
+# fail
+# no:        211
+# fail
+# no:        212
+# fail
+# no:        213
+# fail
+# no:        214
+# fail
+# no:        215
+# fail
+# no:        216
+# fail
+# no:        217
+# fail
+# no:        218
+# fail
+# no:        219
+# fail
+# no:        220
+# fail
+# no:        221
+# fail
+# no:        222
+# fail
+# no:        223
+# fail
+# no:        224
+# fail
+# no:        225
+# fail
+# no:        226
+# fail
+# no:        227
+# fail
+# no:        228
+# fail
+# no:        229
+# fail
+# no:        230
+# fail
+# no:        231
+# fail
+# no:        232
+# fail
+# no:        233
+# fail
+# no:        234
+# fail
+# no:        235
+# fail
+# no:        236
+# fail
+# no:        237
+# fail
+# no:        238
+# fail
+# no:        239
+# fail
+# no:        240
+# fail
+# no:        241
+# fail
+# no:        242
+# fail
+# no:        243
+# fail
+# no:        244
+# fail
+# no:        245
+# fail
+# no:        246
+# fail
+# no:        247
+# fail
+# no:        248
+# fail
+# no:        249
+# fail
+# no:        250
+# fail
+# no:        251
+# fail
+# no:        252
+# fail
+# no:        253
+# fail
+# no:        254
+# fail
+# no:        255
+# fail
+# no:        256
+# fail
+# no:        257
+# fail
+# no:        258
+# fail
+# no:        259
+# fail
+# no:        260
+# fail
+# no:        261
+# fail
+# no:        262
+# fail
+# no:        263
+# fail
+# no:        264
+# fail
+# no:        265
+# fail
+# no:        266
+# fail
+# no:        267
+# fail
+# no:        268
+# fail
+# no:        269
+# fail
+# no:        270
+# fail
+# no:        271
+# fail
+# no:        272
+# fail
+# no:        273
+# fail
+# no:        274
+# fail
+# no:        275
+# fail
+# no:        276
+# fail
+# no:        277
+# fail
+# no:        278
+# fail
+# no:        279
+# fail
+# no:        280
+# fail
+# no:        281
+# fail
+# no:        282
+# fail
+# no:        283
+# fail
+# no:        284
+# fail
+# no:        285
+# fail
+# no:        286
+# fail
+# no:        287
+# fail
+# no:        288
+# fail
+# no:        289
+# fail
+# no:        290
+# fail
+# no:        291
+# fail
+# no:        292
+# fail
+# no:        293
+# fail
+# no:        294
+# fail
+# no:        295
+# fail
+# no:        296
+# fail
+# no:        297
+# fail
+# no:        298
+# fail
+# no:        299
+# fail
+# no:        300
+# fail
+# no:        301
+# fail
+# no:        302
+# fail
+# no:        303
+# fail
+# no:        304
+# fail
+# no:        305
+# fail
+# no:        306
+# fail
+# no:        307
+# fail
+# no:        308
+# fail
+# no:        309
+# fail
+# no:        310
+# fail
+# no:        311
+# fail
+# no:        312
+# fail
+# no:        313
+# fail
+# no:        314
+# fail
+# no:        315
+# fail
+# no:        316
+# fail
+# no:        317
+# fail
+# no:        318
+# fail
+# no:        319
+# fail
+# no:        320
+# fail
+# no:        321
+# fail
+# no:        322
+# fail
+# no:        323
+# fail
+# no:        324
+# fail
+# no:        325
+# fail
+# no:        326
+# fail
+# no:        327
+# fail
+# no:        328
+# fail
+# no:        329
+# fail
+# no:        330
+# fail
+# no:        331
+# fail
+# no:        332
+# fail
+# no:        333
+# fail
+# no:        334
+# fail
+# no:        335
+# fail
+# no:        336
+# fail
+# no:        337
+# fail
+# no:        338
+# fail
+# no:        339
+# fail
+# no:        340
+# fail
+# no:        341
+# fail
+# no:        342
+# fail
+# no:        343
+# fail
+# no:        344
+# fail
+# no:        345
+# fail
+# no:        346
+# fail
+# no:        347
+# fail
+# no:        348
+# fail
+# no:        349
+# fail
+# no:        350
+# fail
+# no:        351
+# fail
+# no:        352
+# fail
+# no:        353
+# fail
+# no:        354
+# fail
+# no:        355
+# fail
+# no:        356
+# fail
+# no:        357
+# fail
+# no:        358
+# fail
+# no:        359
+# fail
+# no:        360
+# fail
+# no:        361
+# fail
+# no:        362
+# fail
+# no:        363
+# fail
+# no:        364
+# fail
+# no:        365
+# fail
+# no:        366
+# fail
+# no:        367
+# fail
+# no:        368
+# fail
+# no:        369
+# fail
+# no:        370
+# fail
+# no:        371
+# fail
+# no:        372
+# fail
+# no:        373
+# fail
+# no:        374
+# fail
+# no:        375
+# fail
+# no:        376
+# fail
+# no:        377
+# fail
+# no:        378
+# fail
+# no:        379
+# fail
+# no:        380
+# fail
+# no:        381
+# fail
+# no:        382
+# fail
+# no:        383
+# fail
+# no:        384
+# fail
+# no:        385
+# fail
+# no:        386
+# fail
+# no:        387
+# fail
+# no:        388
+# fail
+# no:        389
+# fail
+# no:        390
+# fail
+# no:        391
+# fail
+# no:        392
+# fail
+# no:        393
+# fail
+# no:        394
+# fail
+# no:        395
+# fail
+# no:        396
+# fail
+# no:        397
+# fail
+# no:        398
+# fail
+# no:        399
+# fail
+# no:        400
+# fail
+# no:        401
+# fail
+# no:        402
+# fail
+# no:        403
+# fail
+# no:        404
+# fail
+# no:        405
+# fail
+# no:        406
+# fail
+# no:        407
+# fail
+# no:        408
+# fail
+# no:        409
+# fail
+# no:        410
+# fail
+# no:        411
+# fail
+# no:        412
+# fail
+# no:        413
+# fail
+# no:        414
+# fail
+# no:        415
+# fail
+# no:        416
+# fail
+# no:        417
+# fail
+# no:        418
+# fail
+# no:        419
+# fail
+# no:        420
+# fail
+# no:        421
+# fail
+# no:        422
+# fail
+# no:        423
+# fail
+# no:        424
+# fail
+# no:        425
+# fail
+# no:        426
+# fail
+# no:        427
+# fail
+# no:        428
+# fail
+# no:        429
+# fail
+# no:        430
+# fail
+# no:        431
+# fail
+# no:        432
+# fail
+# no:        433
+# fail
+# no:        434
+# fail
+# no:        435
+# fail
+# no:        436
+# fail
+# no:        437
+# fail
+# no:        438
+# fail
+# no:        439
+# fail
+# no:        440
+# fail
+# no:        441
+# fail
+# no:        442
+# fail
+# no:        443
+# fail
+# no:        444
+# fail
+# no:        445
+# fail
+# no:        446
+# fail
+# no:        447
+# fail
+# no:        448
+# fail
+# no:        449
+# fail
+# no:        450
+# fail
+# no:        451
+# fail
+# no:        452
+# fail
+# no:        453
+# fail
+# no:        454
+# fail
+# no:        455
+# fail
+# no:        456
+# fail
+# no:        457
+# fail
+# no:        458
+# fail
+# no:        459
+# fail
+# no:        460
+# fail
+# no:        461
+# fail
+# no:        462
+# fail
+# no:        463
+# fail
+# no:        464
+# fail
+# no:        465
+# fail
+# no:        466
+# fail
+# no:        467
+# fail
+# no:        468
+# fail
+# no:        469
+# fail
+# no:        470
+# fail
+# no:        471
+# fail
+# no:        472
+# fail
+# no:        473
+# fail
+# no:        474
+# fail
+# no:        475
+# fail
+# no:        476
+# fail
+# no:        477
+# fail
+# no:        478
+# fail
+# no:        479
+# fail
+# no:        480
+# fail
+# no:        481
+# fail
+# no:        482
+# fail
+# no:        483
+# fail
+# no:        484
+# fail
+# no:        485
+# fail
+# no:        486
+# fail
+# no:        487
+# fail
+# no:        488
+# fail
+# no:        489
+# fail
+# no:        490
+# fail
+# no:        491
+# fail
+# no:        492
+# fail
+# no:        493
+# fail
+# no:        494
+# fail
+# no:        495
+# fail
+# no:        496
+# fail
+# no:        497
+# fail
+# no:        498
+# fail
+# no:        499
+# fail
+# no:        500
+# fail
+# no:        501
+# fail
+# no:        502
+# fail
+# no:        503
+# fail
+# no:        504
+# fail
+# no:        505
+# fail
+# no:        506
+# fail
+# no:        507
+# fail
+# no:        508
+# fail
+# no:        509
+# fail
+# no:        510
+# fail
+# no:        511
+# fail
+# no:        512
+# fail
+# no:        513
+# fail
+# no:        514
+# fail
+# no:        515
+# fail
+# no:        516
+# fail
+# no:        517
+# fail
+# no:        518
+# fail
+# no:        519
+# fail
+# no:        520
+# fail
+# no:        521
+# fail
+# no:        522
+# fail
+# no:        523
+# fail
+# no:        524
+# fail
+# no:        525
+# fail
+# no:        526
+# fail
+# no:        527
+# fail
+# no:        528
+# fail
+# no:        529
+# fail
+# no:        530
+# fail
+# no:        531
+# fail
+# no:        532
+# fail
+# no:        533
+# fail
+# no:        534
+# fail
+# no:        535
+# fail
+# no:        536
+# fail
+# no:        537
+# fail
+# no:        538
+# fail
+# no:        539
+# fail
+# no:        540
+# fail
+# no:        541
+# fail
+# no:        542
+# fail
+# no:        543
+# fail
+# no:        544
+# fail
+# no:        545
+# fail
+# no:        546
+# fail
+# no:        547
+# fail
+# no:        548
+# fail
+# no:        549
+# fail
+# no:        550
+# fail
+# no:        551
+# fail
+# no:        552
+# fail
+# no:        553
+# fail
+# no:        554
+# fail
+# no:        555
+# fail
+# no:        556
+# fail
+# no:        557
+# fail
+# no:        558
+# fail
+# no:        559
+# fail
+# no:        560
+# fail
+# no:        561
+# fail
+# no:        562
+# fail
+# no:        563
+# fail
+# no:        564
+# fail
+# no:        565
+# fail
+# no:        566
+# fail
+# no:        567
+# fail
+# no:        568
+# fail
+# no:        569
+# fail
+# no:        570
+# fail
+# no:        571
+# fail
+# no:        572
+# fail
+# no:        573
+# fail
+# no:        574
+# fail
+# no:        575
+# fail
+# no:        576
+# fail
+# no:        577
+# fail
+# no:        578
+# fail
+# no:        579
+# fail
+# no:        580
+# fail
+# no:        581
+# fail
+# no:        582
+# fail
+# no:        583
+# fail
+# no:        584
+# fail
+# no:        585
+# fail
+# no:        586
+# fail
+# no:        587
+# fail
+# no:        588
+# fail
+# no:        589
+# fail
+# no:        590
+# fail
+# no:        591
+# fail
+# no:        592
+# fail
+# no:        593
+# fail
+# no:        594
+# fail
+# no:        595
+# fail
+# no:        596
+# fail
+# no:        597
+# fail
+# no:        598
+# fail
+# no:        599
+# fail
+# no:        600
+# fail
+# no:        601
+# fail
+# no:        602
+# fail
+# no:        603
+# fail
+# no:        604
+# fail
+# no:        605
+# fail
+# no:        606
+# fail
+# no:        607
+# fail
+# no:        608
+# fail
+# no:        609
+# fail
+# no:        610
+# fail
+# no:        611
+# fail
+# no:        612
+# fail
+# no:        613
+# fail
+# no:        614
+# fail
+# no:        615
+# fail
+# no:        616
+# fail
+# no:        617
+# fail
+# no:        618
+# fail
+# no:        619
+# fail
+# no:        620
+# fail
+# no:        621
+# fail
+# no:        622
+# fail
+# no:        623
+# fail
+# no:        624
+# fail
+# no:        625
+# fail
+# no:        626
+# fail
+# no:        627
+# fail
+# no:        628
+# fail
+# no:        629
+# fail
+# no:        630
+# fail
+# no:        631
+# fail
+# no:        632
+# fail
+# no:        633
+# fail
+# no:        634
+# fail
+# no:        635
+# fail
+# no:        636
+# fail
+# no:        637
+# fail
+# no:        638
+# fail
+# no:        639
+# fail
+# no:        640
+# fail
+# no:        641
+# fail
+# no:        642
+# fail
+# no:        643
+# fail
+# no:        644
+# fail
+# no:        645
+# fail
+# no:        646
+# fail
+# no:        647
+# fail
+# no:        648
+# fail
+# no:        649
+# fail
+# no:        650
+# fail
+# no:        651
+# fail
+# no:        652
+# fail
+# no:        653
+# fail
+# no:        654
+# fail
+# no:        655
+# fail
+# no:        656
+# fail
+# no:        657
+# fail
+# no:        658
+# fail
+# no:        659
+# fail
+# no:        660
+# fail
+# no:        661
+# fail
+# no:        662
+# fail
+# no:        663
+# fail
+# no:        664
+# fail
+# no:        665
+# fail
+# no:        666
+# fail
+# no:        667
+# fail
+# no:        668
+# fail
+# no:        669
+# fail
+# no:        670
+# fail
+# no:        671
+# fail
+# no:        672
+# fail
+# no:        673
+# fail
+# no:        674
+# fail
+# no:        675
+# fail
+# no:        676
+# fail
+# no:        677
+# fail
+# no:        678
+# fail
+# no:        679
+# fail
+# no:        680
+# fail
+# no:        681
+# fail
+# no:        682
+# fail
+# no:        683
+# fail
+# no:        684
+# fail
+# no:        685
+# fail
+# no:        686
+# fail
+# no:        687
+# fail
+# no:        688
+# fail
+# no:        689
+# fail
+# no:        690
+# fail
+# no:        691
+# fail
+# no:        692
+# fail
+# no:        693
+# fail
+# no:        694
+# fail
+# no:        695
+# fail
+# no:        696
+# fail
+# no:        697
+# fail
+# no:        698
+# fail
+# no:        699
+# fail
+# no:        700
+# fail
+# no:        701
+# fail
+# no:        702
+# fail
+# no:        703
+# fail
+# no:        704
+# fail
+# no:        705
+# fail
+# no:        706
+# fail
+# no:        707
+# fail
+# no:        708
+# fail
+# no:        709
+# fail
+# no:        710
+# fail
+# no:        711
+# fail
+# no:        712
+# fail
+# no:        713
+# fail
+# no:        714
+# fail
+# no:        715
+# fail
+# no:        716
+# fail
+# no:        717
+# fail
+# no:        718
+# fail
+# no:        719
+# fail
+# no:        720
+# fail
+# no:        721
+# fail
+# no:        722
+# fail
+# no:        723
+# fail
+# no:        724
+# fail
+# no:        725
+# fail
+# no:        726
+# fail
+# no:        727
+# fail
+# no:        728
+# fail
+# no:        729
+# fail
+# no:        730
+# fail
+# no:        731
+# fail
+# no:        732
+# fail
+# no:        733
+# fail
+# no:        734
+# fail
+# no:        735
+# fail
+# no:        736
+# fail
+# no:        737
+# fail
+# no:        738
+# fail
+# no:        739
+# fail
+# no:        740
+# fail
+# no:        741
+# fail
+# no:        742
+# fail
+# no:        743
+# fail
+# no:        744
+# fail
+# no:        745
+# fail
+# no:        746
+# fail
+# no:        747
+# fail
+# no:        748
+# fail
+# no:        749
+# fail
+# no:        750
+# fail
+# no:        751
+# fail
+# no:        752
+# fail
+# no:        753
+# fail
+# no:        754
+# fail
+# no:        755
+# fail
+# no:        756
+# fail
+# no:        757
+# fail
+# no:        758
+# fail
+# no:        759
+# fail
+# no:        760
+# fail
+# no:        761
+# fail
+# no:        762
+# fail
+# no:        763
+# fail
+# no:        764
+# fail
+# no:        765
+# fail
+# no:        766
+# fail
+# no:        767
+# fail
+# no:        768
+# fail
+# no:        769
+# fail
+# no:        770
+# fail
+# no:        771
+# fail
+# no:        772
+# fail
+# no:        773
+# fail
+# no:        774
+# fail
+# no:        775
+# fail
+# no:        776
+# fail
+# no:        777
+# fail
+# no:        778
+# fail
+# no:        779
+# fail
+# no:        780
+# fail
+# no:        781
+# fail
+# no:        782
+# fail
+# no:        783
+# fail
+# no:        784
+# fail
+# no:        785
+# fail
+# no:        786
+# fail
+# no:        787
+# fail
+# no:        788
+# fail
+# no:        789
+# fail
+# no:        790
+# fail
+# no:        791
+# fail
+# no:        792
+# fail
+# no:        793
+# fail
+# no:        794
+# fail
+# no:        795
+# fail
+# no:        796
+# fail
+# no:        797
+# fail
+# no:        798
+# fail
+# no:        799
+# fail
+# no:        800
+# fail
+# no:        801
+# fail
+# no:        802
+# fail
+# no:        803
+# fail
+# no:        804
+# fail
+# no:        805
+# fail
+# no:        806
+# fail
+# no:        807
+# fail
+# no:        808
+# fail
+# no:        809
+# fail
+# no:        810
+# fail
+# no:        811
+# fail
+# no:        812
+# fail
+# no:        813
+# fail
+# no:        814
+# fail
+# no:        815
+# fail
+# no:        816
+# fail
+# no:        817
+# fail
+# no:        818
+# fail
+# no:        819
+# fail
+# no:        820
+# fail
+# no:        821
+# fail
+# no:        822
+# fail
+# no:        823
+# fail
+# no:        824
+# fail
+# no:        825
+# fail
+# no:        826
+# fail
+# no:        827
+# fail
+# no:        828
+# fail
+# no:        829
+# fail
+# no:        830
+# fail
+# no:        831
+# fail
+# no:        832
+# fail
+# no:        833
+# fail
+# no:        834
+# fail
+# no:        835
+# fail
+# no:        836
+# fail
+# no:        837
+# fail
+# no:        838
+# fail
+# no:        839
+# fail
+# no:        840
+# fail
+# no:        841
+# fail
+# no:        842
+# fail
+# no:        843
+# fail
+# no:        844
+# fail
+# no:        845
+# fail
+# no:        846
+# fail
+# no:        847
+# fail
+# no:        848
+# fail
+# no:        849
+# fail
+# no:        850
+# fail
+# no:        851
+# fail
+# no:        852
+# fail
+# no:        853
+# fail
+# no:        854
+# fail
+# no:        855
+# fail
+# no:        856
+# fail
+# no:        857
+# fail
+# no:        858
+# fail
+# no:        859
+# fail
+# no:        860
+# fail
+# no:        861
+# fail
+# no:        862
+# fail
+# no:        863
+# fail
+# no:        864
+# fail
+# no:        865
+# fail
+# no:        866
+# fail
+# no:        867
+# fail
+# no:        868
+# fail
+# no:        869
+# fail
+# no:        870
+# fail
+# no:        871
+# fail
+# no:        872
+# fail
+# no:        873
+# fail
+# no:        874
+# fail
+# no:        875
+# fail
+# no:        876
+# fail
+# no:        877
+# fail
+# no:        878
+# fail
+# no:        879
+# fail
+# no:        880
+# fail
+# no:        881
+# fail
+# no:        882
+# fail
+# no:        883
+# fail
+# no:        884
+# fail
+# no:        885
+# fail
+# no:        886
+# fail
+# no:        887
+# fail
+# no:        888
+# fail
+# no:        889
+# fail
+# no:        890
+# fail
+# no:        891
+# fail
+# no:        892
+# fail
+# no:        893
+# fail
+# no:        894
+# fail
+# no:        895
+# fail
+# no:        896
+# fail
+# no:        897
+# fail
+# no:        898
+# fail
+# no:        899
+# fail
+# no:        900
+# fail
+# no:        901
+# fail
+# no:        902
+# fail
+# no:        903
+# fail
+# no:        904
+# fail
+# no:        905
+# fail
+# no:        906
+# fail
+# no:        907
+# fail
+# no:        908
+# fail
+# no:        909
+# fail
+# no:        910
+# fail
+# no:        911
+# fail
+# no:        912
+# fail
+# no:        913
+# fail
+# no:        914
+# fail
+# no:        915
+# fail
+# no:        916
+# fail
+# no:        917
+# fail
+# no:        918
+# fail
+# no:        919
+# fail
+# no:        920
+# fail
+# no:        921
+# fail
+# no:        922
+# fail
+# no:        923
+# fail
+# no:        924
+# fail
+# no:        925
+# fail
+# no:        926
+# fail
+# no:        927
+# fail
+# no:        928
+# fail
+# no:        929
+# fail
+# no:        930
+# fail
+# no:        931
+# fail
+# no:        932
+# fail
+# no:        933
+# fail
+# no:        934
+# fail
+# no:        935
+# fail
+# no:        936
+# fail
+# no:        937
+# fail
+# no:        938
+# fail
+# no:        939
+# fail
+# no:        940
+# fail
+# no:        941
+# fail
+# no:        942
+# fail
+# no:        943
+# fail
+# no:        944
+# fail
+# no:        945
+# fail
+# no:        946
+# fail
+# no:        947
+# fail
+# no:        948
+# fail
+# no:        949
+# fail
+# no:        950
+# fail
+# no:        951
+# fail
+# no:        952
+# fail
+# no:        953
+# fail
+# no:        954
+# fail
+# no:        955
+# fail
+# no:        956
+# fail
+# no:        957
+# fail
+# no:        958
+# fail
+# no:        959
+# fail
+# no:        960
+# fail
+# no:        961
+# fail
+# no:        962
+# fail
+# no:        963
+# fail
+# no:        964
+# fail
+# no:        965
+# fail
+# no:        966
+# fail
+# no:        967
+# fail
+# no:        968
+# fail
+# no:        969
+# fail
+# no:        970
+# fail
+# no:        971
+# fail
+# no:        972
+# fail
+# no:        973
+# fail
+# no:        974
+# fail
+# no:        975
+# fail
+# no:        976
+# fail
+# no:        977
+# fail
+# no:        978
+# fail
+# no:        979
+# fail
+# no:        980
+# fail
+# no:        981
+# fail
+# no:        982
+# fail
+# no:        983
+# fail
+# no:        984
+# fail
+# no:        985
+# fail
+# no:        986
+# fail
+# no:        987
+# fail
+# no:        988
+# fail
+# no:        989
+# fail
+# no:        990
+# fail
+# no:        991
+# fail
+# no:        992
+# fail
+# no:        993
+# fail
+# no:        994
+# fail
+# no:        995
+# fail
+# no:        996
+# fail
+# no:        997
+# fail
+# no:        998
+# fail
+# no:        999
+# fail
+# no:       1000
+# fail
+# no:       1001
+# fail
+# no:       1002
+# fail
+# no:       1003
+# fail
+# no:       1004
+# fail
+# no:       1005
+# fail
+# no:       1006
+# fail
+# no:       1007
+# yourall fail
+run
+run
+run
+run
+run
+run
+run
+vsim -gui work.adder32_tb
+# End time: 01:01:21 on Dec 22,2025, Elapsed time: 0:03:10
+# Errors: 0, Warnings: 2
+# vsim -gui work.adder32_tb 
+# Start time: 01:01:22 on Dec 22,2025
+# Loading sv_std.std
+# Loading work.adder32_tb
+# Loading work.adder32
+add wave -position insertpoint sim:/adder32_tb/*
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: hbc  Hostname: SHAHID  ProcessID: 11768
+#           Attempting to use alternate WLF file "./wlft2x3xgc".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft2x3xgc
+run
+# fail
+# no:          1
+# fail
+# no:          2
+# fail
+# no:          3
+# fail
+# no:          4
+# fail
+# no:          5
+# fail
+# no:          6
+# fail
+# no:          7
+# fail
+# no:          8
+# fail
+# no:          9
+# fail
+# no:         10
+# fail
+# no:         11
+# fail
+# no:         12
+# fail
+# no:         13
+# fail
+# no:         14
+# fail
+# no:         15
+# fail
+# no:         16
+# fail
+# no:         17
+# fail
+# no:         18
+# fail
+# no:         19
+# fail
+# no:         20
+# fail
+# no:         21
+# fail
+# no:         22
+# fail
+# no:         23
+# fail
+# no:         24
+# fail
+# no:         25
+# fail
+# no:         26
+# fail
+# no:         27
+# fail
+# no:         28
+# fail
+# no:         29
+# fail
+# no:         30
+# fail
+# no:         31
+# fail
+# no:         32
+# fail
+# no:         33
+# fail
+# no:         34
+# fail
+# no:         35
+# fail
+# no:         36
+# fail
+# no:         37
+# fail
+# no:         38
+# fail
+# no:         39
+# fail
+# no:         40
+# fail
+# no:         41
+# fail
+# no:         42
+# fail
+# no:         43
+# fail
+# no:         44
+# fail
+# no:         45
+# fail
+# no:         46
+# fail
+# no:         47
+# fail
+# no:         48
+# fail
+# no:         49
+# fail
+# no:         50
+# fail
+# no:         51
+# fail
+# no:         52
+# fail
+# no:         53
+# fail
+# no:         54
+# fail
+# no:         55
+# fail
+# no:         56
+# fail
+# no:         57
+# fail
+# no:         58
+# fail
+# no:         59
+# fail
+# no:         60
+# fail
+# no:         61
+# fail
+# no:         62
+# fail
+# no:         63
+# fail
+# no:         64
+# fail
+# no:         65
+# fail
+# no:         66
+# fail
+# no:         67
+# fail
+# no:         68
+# fail
+# no:         69
+# fail
+# no:         70
+# fail
+# no:         71
+# fail
+# no:         72
+# fail
+# no:         73
+# fail
+# no:         74
+# fail
+# no:         75
+# fail
+# no:         76
+# fail
+# no:         77
+# fail
+# no:         78
+# fail
+# no:         79
+# fail
+# no:         80
+# fail
+# no:         81
+# fail
+# no:         82
+# fail
+# no:         83
+# fail
+# no:         84
+# fail
+# no:         85
+# fail
+# no:         86
+# fail
+# no:         87
+# fail
+# no:         88
+# fail
+# no:         89
+# fail
+# no:         90
+# fail
+# no:         91
+# fail
+# no:         92
+# fail
+# no:         93
+# fail
+# no:         94
+# fail
+# no:         95
+# fail
+# no:         96
+# fail
+# no:         97
+# fail
+# no:         98
+# fail
+# no:         99
+# fail
+# no:        100
+# fail
+# no:        101
+# fail
+# no:        102
+# fail
+# no:        103
+# fail
+# no:        104
+# fail
+# no:        105
+# fail
+# no:        106
+# fail
+# no:        107
+# fail
+# no:        108
+# fail
+# no:        109
+# fail
+# no:        110
+# fail
+# no:        111
+# fail
+# no:        112
+# fail
+# no:        113
+# fail
+# no:        114
+# fail
+# no:        115
+# fail
+# no:        116
+# fail
+# no:        117
+# fail
+# no:        118
+# fail
+# no:        119
+# fail
+# no:        120
+# fail
+# no:        121
+# fail
+# no:        122
+# fail
+# no:        123
+# fail
+# no:        124
+# fail
+# no:        125
+# fail
+# no:        126
+# fail
+# no:        127
+# fail
+# no:        128
+# fail
+# no:        129
+# fail
+# no:        130
+# fail
+# no:        131
+# fail
+# no:        132
+# fail
+# no:        133
+# fail
+# no:        134
+# fail
+# no:        135
+# fail
+# no:        136
+# fail
+# no:        137
+# fail
+# no:        138
+# fail
+# no:        139
+# fail
+# no:        140
+# fail
+# no:        141
+# fail
+# no:        142
+# fail
+# no:        143
+# fail
+# no:        144
+# fail
+# no:        145
+# fail
+# no:        146
+# fail
+# no:        147
+# fail
+# no:        148
+# fail
+# no:        149
+# fail
+# no:        150
+# fail
+# no:        151
+# fail
+# no:        152
+# fail
+# no:        153
+# fail
+# no:        154
+# fail
+# no:        155
+# fail
+# no:        156
+# fail
+# no:        157
+# fail
+# no:        158
+# fail
+# no:        159
+# fail
+# no:        160
+# fail
+# no:        161
+# fail
+# no:        162
+# fail
+# no:        163
+# fail
+# no:        164
+# fail
+# no:        165
+# fail
+# no:        166
+# fail
+# no:        167
+# fail
+# no:        168
+# fail
+# no:        169
+# fail
+# no:        170
+# fail
+# no:        171
+# fail
+# no:        172
+# fail
+# no:        173
+# fail
+# no:        174
+# fail
+# no:        175
+# fail
+# no:        176
+# fail
+# no:        177
+# fail
+# no:        178
+# fail
+# no:        179
+# fail
+# no:        180
+# fail
+# no:        181
+# fail
+# no:        182
+# fail
+# no:        183
+# fail
+# no:        184
+# fail
+# no:        185
+# fail
+# no:        186
+# fail
+# no:        187
+# fail
+# no:        188
+# fail
+# no:        189
+# fail
+# no:        190
+# fail
+# no:        191
+# fail
+# no:        192
+# fail
+# no:        193
+# fail
+# no:        194
+# fail
+# no:        195
+# fail
+# no:        196
+# fail
+# no:        197
+# fail
+# no:        198
+# fail
+# no:        199
+# fail
+# no:        200
+# fail
+# no:        201
+# fail
+# no:        202
+# fail
+# no:        203
+# fail
+# no:        204
+# fail
+# no:        205
+# fail
+# no:        206
+# fail
+# no:        207
+# fail
+# no:        208
+# fail
+# no:        209
+# fail
+# no:        210
+# fail
+# no:        211
+# fail
+# no:        212
+# fail
+# no:        213
+# fail
+# no:        214
+# fail
+# no:        215
+# fail
+# no:        216
+# fail
+# no:        217
+# fail
+# no:        218
+# fail
+# no:        219
+# fail
+# no:        220
+# fail
+# no:        221
+# fail
+# no:        222
+# fail
+# no:        223
+# fail
+# no:        224
+# fail
+# no:        225
+# fail
+# no:        226
+# fail
+# no:        227
+# fail
+# no:        228
+# fail
+# no:        229
+# fail
+# no:        230
+# fail
+# no:        231
+# fail
+# no:        232
+# fail
+# no:        233
+# fail
+# no:        234
+# fail
+# no:        235
+# fail
+# no:        236
+# fail
+# no:        237
+# fail
+# no:        238
+# fail
+# no:        239
+# fail
+# no:        240
+# fail
+# no:        241
+# fail
+# no:        242
+# fail
+# no:        243
+# fail
+# no:        244
+# fail
+# no:        245
+# fail
+# no:        246
+# fail
+# no:        247
+# fail
+# no:        248
+# fail
+# no:        249
+# fail
+# no:        250
+# fail
+# no:        251
+# fail
+# no:        252
+# fail
+# no:        253
+# fail
+# no:        254
+# fail
+# no:        255
+# fail
+# no:        256
+# fail
+# no:        257
+# fail
+# no:        258
+# fail
+# no:        259
+# fail
+# no:        260
+# fail
+# no:        261
+# fail
+# no:        262
+# fail
+# no:        263
+# fail
+# no:        264
+# fail
+# no:        265
+# fail
+# no:        266
+# fail
+# no:        267
+# fail
+# no:        268
+# fail
+# no:        269
+# fail
+# no:        270
+# fail
+# no:        271
+# fail
+# no:        272
+# fail
+# no:        273
+# fail
+# no:        274
+# fail
+# no:        275
+# fail
+# no:        276
+# fail
+# no:        277
+# fail
+# no:        278
+# fail
+# no:        279
+# fail
+# no:        280
+# fail
+# no:        281
+# fail
+# no:        282
+# fail
+# no:        283
+# fail
+# no:        284
+# fail
+# no:        285
+# fail
+# no:        286
+# fail
+# no:        287
+# fail
+# no:        288
+# fail
+# no:        289
+# fail
+# no:        290
+# fail
+# no:        291
+# fail
+# no:        292
+# fail
+# no:        293
+# fail
+# no:        294
+# fail
+# no:        295
+# fail
+# no:        296
+# fail
+# no:        297
+# fail
+# no:        298
+# fail
+# no:        299
+# fail
+# no:        300
+# fail
+# no:        301
+# fail
+# no:        302
+# fail
+# no:        303
+# fail
+# no:        304
+# fail
+# no:        305
+# fail
+# no:        306
+# fail
+# no:        307
+# fail
+# no:        308
+# fail
+# no:        309
+# fail
+# no:        310
+# fail
+# no:        311
+# fail
+# no:        312
+# fail
+# no:        313
+# fail
+# no:        314
+# fail
+# no:        315
+# fail
+# no:        316
+# fail
+# no:        317
+# fail
+# no:        318
+# fail
+# no:        319
+# fail
+# no:        320
+# fail
+# no:        321
+# fail
+# no:        322
+# fail
+# no:        323
+# fail
+# no:        324
+# fail
+# no:        325
+# fail
+# no:        326
+# fail
+# no:        327
+# fail
+# no:        328
+# fail
+# no:        329
+# fail
+# no:        330
+# fail
+# no:        331
+# fail
+# no:        332
+# fail
+# no:        333
+# fail
+# no:        334
+# fail
+# no:        335
+# fail
+# no:        336
+# fail
+# no:        337
+# fail
+# no:        338
+# fail
+# no:        339
+# fail
+# no:        340
+# fail
+# no:        341
+# fail
+# no:        342
+# fail
+# no:        343
+# fail
+# no:        344
+# fail
+# no:        345
+# fail
+# no:        346
+# fail
+# no:        347
+# fail
+# no:        348
+# fail
+# no:        349
+# fail
+# no:        350
+# fail
+# no:        351
+# fail
+# no:        352
+# fail
+# no:        353
+# fail
+# no:        354
+# fail
+# no:        355
+# fail
+# no:        356
+# fail
+# no:        357
+# fail
+# no:        358
+# fail
+# no:        359
+# fail
+# no:        360
+# fail
+# no:        361
+# fail
+# no:        362
+# fail
+# no:        363
+# fail
+# no:        364
+# fail
+# no:        365
+# fail
+# no:        366
+# fail
+# no:        367
+# fail
+# no:        368
+# fail
+# no:        369
+# fail
+# no:        370
+# fail
+# no:        371
+# fail
+# no:        372
+# fail
+# no:        373
+# fail
+# no:        374
+# fail
+# no:        375
+# fail
+# no:        376
+# fail
+# no:        377
+# fail
+# no:        378
+# fail
+# no:        379
+# fail
+# no:        380
+# fail
+# no:        381
+# fail
+# no:        382
+# fail
+# no:        383
+# fail
+# no:        384
+# fail
+# no:        385
+# fail
+# no:        386
+# fail
+# no:        387
+# fail
+# no:        388
+# fail
+# no:        389
+# fail
+# no:        390
+# fail
+# no:        391
+# fail
+# no:        392
+# fail
+# no:        393
+# fail
+# no:        394
+# fail
+# no:        395
+# fail
+# no:        396
+# fail
+# no:        397
+# fail
+# no:        398
+# fail
+# no:        399
+# fail
+# no:        400
+# fail
+# no:        401
+# fail
+# no:        402
+# fail
+# no:        403
+# fail
+# no:        404
+# fail
+# no:        405
+# fail
+# no:        406
+# fail
+# no:        407
+# fail
+# no:        408
+# fail
+# no:        409
+# fail
+# no:        410
+# fail
+# no:        411
+# fail
+# no:        412
+# fail
+# no:        413
+# fail
+# no:        414
+# fail
+# no:        415
+# fail
+# no:        416
+# fail
+# no:        417
+# fail
+# no:        418
+# fail
+# no:        419
+# fail
+# no:        420
+# fail
+# no:        421
+# fail
+# no:        422
+# fail
+# no:        423
+# fail
+# no:        424
+# fail
+# no:        425
+# fail
+# no:        426
+# fail
+# no:        427
+# fail
+# no:        428
+# fail
+# no:        429
+# fail
+# no:        430
+# fail
+# no:        431
+# fail
+# no:        432
+# fail
+# no:        433
+# fail
+# no:        434
+# fail
+# no:        435
+# fail
+# no:        436
+# fail
+# no:        437
+# fail
+# no:        438
+# fail
+# no:        439
+# fail
+# no:        440
+# fail
+# no:        441
+# fail
+# no:        442
+# fail
+# no:        443
+# fail
+# no:        444
+# fail
+# no:        445
+# fail
+# no:        446
+# fail
+# no:        447
+# fail
+# no:        448
+# fail
+# no:        449
+# fail
+# no:        450
+# fail
+# no:        451
+# fail
+# no:        452
+# fail
+# no:        453
+# fail
+# no:        454
+# fail
+# no:        455
+# fail
+# no:        456
+# fail
+# no:        457
+# fail
+# no:        458
+# fail
+# no:        459
+# fail
+# no:        460
+# fail
+# no:        461
+# fail
+# no:        462
+# fail
+# no:        463
+# fail
+# no:        464
+# fail
+# no:        465
+# fail
+# no:        466
+# fail
+# no:        467
+# fail
+# no:        468
+# fail
+# no:        469
+# fail
+# no:        470
+# fail
+# no:        471
+# fail
+# no:        472
+# fail
+# no:        473
+# fail
+# no:        474
+# fail
+# no:        475
+# fail
+# no:        476
+# fail
+# no:        477
+# fail
+# no:        478
+# fail
+# no:        479
+# fail
+# no:        480
+# fail
+# no:        481
+# fail
+# no:        482
+# fail
+# no:        483
+# fail
+# no:        484
+# fail
+# no:        485
+# fail
+# no:        486
+# fail
+# no:        487
+# fail
+# no:        488
+# fail
+# no:        489
+# fail
+# no:        490
+# fail
+# no:        491
+# fail
+# no:        492
+# fail
+# no:        493
+# fail
+# no:        494
+# fail
+# no:        495
+# fail
+# no:        496
+# fail
+# no:        497
+# fail
+# no:        498
+# fail
+# no:        499
+# fail
+# no:        500
+# fail
+# no:        501
+# fail
+# no:        502
+# fail
+# no:        503
+# fail
+# no:        504
+# fail
+# no:        505
+# fail
+# no:        506
+# fail
+# no:        507
+# fail
+# no:        508
+# fail
+# no:        509
+# fail
+# no:        510
+# fail
+# no:        511
+# fail
+# no:        512
+# fail
+# no:        513
+# fail
+# no:        514
+# fail
+# no:        515
+# fail
+# no:        516
+# fail
+# no:        517
+# fail
+# no:        518
+# fail
+# no:        519
+# fail
+# no:        520
+# fail
+# no:        521
+# fail
+# no:        522
+# fail
+# no:        523
+# fail
+# no:        524
+# fail
+# no:        525
+# fail
+# no:        526
+# fail
+# no:        527
+# fail
+# no:        528
+# fail
+# no:        529
+# fail
+# no:        530
+# fail
+# no:        531
+# fail
+# no:        532
+# fail
+# no:        533
+# fail
+# no:        534
+# fail
+# no:        535
+# fail
+# no:        536
+# fail
+# no:        537
+# fail
+# no:        538
+# fail
+# no:        539
+# fail
+# no:        540
+# fail
+# no:        541
+# fail
+# no:        542
+# fail
+# no:        543
+# fail
+# no:        544
+# fail
+# no:        545
+# fail
+# no:        546
+# fail
+# no:        547
+# fail
+# no:        548
+# fail
+# no:        549
+# fail
+# no:        550
+# fail
+# no:        551
+# fail
+# no:        552
+# fail
+# no:        553
+# fail
+# no:        554
+# fail
+# no:        555
+# fail
+# no:        556
+# fail
+# no:        557
+# fail
+# no:        558
+# fail
+# no:        559
+# fail
+# no:        560
+# fail
+# no:        561
+# fail
+# no:        562
+# fail
+# no:        563
+# fail
+# no:        564
+# fail
+# no:        565
+# fail
+# no:        566
+# fail
+# no:        567
+# fail
+# no:        568
+# fail
+# no:        569
+# fail
+# no:        570
+# fail
+# no:        571
+# fail
+# no:        572
+# fail
+# no:        573
+# fail
+# no:        574
+# fail
+# no:        575
+# fail
+# no:        576
+# fail
+# no:        577
+# fail
+# no:        578
+# fail
+# no:        579
+# fail
+# no:        580
+# fail
+# no:        581
+# fail
+# no:        582
+# fail
+# no:        583
+# fail
+# no:        584
+# fail
+# no:        585
+# fail
+# no:        586
+# fail
+# no:        587
+# fail
+# no:        588
+# fail
+# no:        589
+# fail
+# no:        590
+# fail
+# no:        591
+# fail
+# no:        592
+# fail
+# no:        593
+# fail
+# no:        594
+# fail
+# no:        595
+# fail
+# no:        596
+# fail
+# no:        597
+# fail
+# no:        598
+# fail
+# no:        599
+# fail
+# no:        600
+# fail
+# no:        601
+# fail
+# no:        602
+# fail
+# no:        603
+# fail
+# no:        604
+# fail
+# no:        605
+# fail
+# no:        606
+# fail
+# no:        607
+# fail
+# no:        608
+# fail
+# no:        609
+# fail
+# no:        610
+# fail
+# no:        611
+# fail
+# no:        612
+# fail
+# no:        613
+# fail
+# no:        614
+# fail
+# no:        615
+# fail
+# no:        616
+# fail
+# no:        617
+# fail
+# no:        618
+# fail
+# no:        619
+# fail
+# no:        620
+# fail
+# no:        621
+# fail
+# no:        622
+# fail
+# no:        623
+# fail
+# no:        624
+# fail
+# no:        625
+# fail
+# no:        626
+# fail
+# no:        627
+# fail
+# no:        628
+# fail
+# no:        629
+# fail
+# no:        630
+# fail
+# no:        631
+# fail
+# no:        632
+# fail
+# no:        633
+# fail
+# no:        634
+# fail
+# no:        635
+# fail
+# no:        636
+# fail
+# no:        637
+# fail
+# no:        638
+# fail
+# no:        639
+# fail
+# no:        640
+# fail
+# no:        641
+# fail
+# no:        642
+# fail
+# no:        643
+# fail
+# no:        644
+# fail
+# no:        645
+# fail
+# no:        646
+# fail
+# no:        647
+# fail
+# no:        648
+# fail
+# no:        649
+# fail
+# no:        650
+# fail
+# no:        651
+# fail
+# no:        652
+# fail
+# no:        653
+# fail
+# no:        654
+# fail
+# no:        655
+# fail
+# no:        656
+# fail
+# no:        657
+# fail
+# no:        658
+# fail
+# no:        659
+# fail
+# no:        660
+# fail
+# no:        661
+# fail
+# no:        662
+# fail
+# no:        663
+# fail
+# no:        664
+# fail
+# no:        665
+# fail
+# no:        666
+# fail
+# no:        667
+# fail
+# no:        668
+# fail
+# no:        669
+# fail
+# no:        670
+# fail
+# no:        671
+# fail
+# no:        672
+# fail
+# no:        673
+# fail
+# no:        674
+# fail
+# no:        675
+# fail
+# no:        676
+# fail
+# no:        677
+# fail
+# no:        678
+# fail
+# no:        679
+# fail
+# no:        680
+# fail
+# no:        681
+# fail
+# no:        682
+# fail
+# no:        683
+# fail
+# no:        684
+# fail
+# no:        685
+# fail
+# no:        686
+# fail
+# no:        687
+# fail
+# no:        688
+# fail
+# no:        689
+# fail
+# no:        690
+# fail
+# no:        691
+# fail
+# no:        692
+# fail
+# no:        693
+# fail
+# no:        694
+# fail
+# no:        695
+# fail
+# no:        696
+# fail
+# no:        697
+# fail
+# no:        698
+# fail
+# no:        699
+# fail
+# no:        700
+# fail
+# no:        701
+# fail
+# no:        702
+# fail
+# no:        703
+# fail
+# no:        704
+# fail
+# no:        705
+# fail
+# no:        706
+# fail
+# no:        707
+# fail
+# no:        708
+# fail
+# no:        709
+# fail
+# no:        710
+# fail
+# no:        711
+# fail
+# no:        712
+# fail
+# no:        713
+# fail
+# no:        714
+# fail
+# no:        715
+# fail
+# no:        716
+# fail
+# no:        717
+# fail
+# no:        718
+# fail
+# no:        719
+# fail
+# no:        720
+# fail
+# no:        721
+# fail
+# no:        722
+# fail
+# no:        723
+# fail
+# no:        724
+# fail
+# no:        725
+# fail
+# no:        726
+# fail
+# no:        727
+# fail
+# no:        728
+# fail
+# no:        729
+# fail
+# no:        730
+# fail
+# no:        731
+# fail
+# no:        732
+# fail
+# no:        733
+# fail
+# no:        734
+# fail
+# no:        735
+# fail
+# no:        736
+# fail
+# no:        737
+# fail
+# no:        738
+# fail
+# no:        739
+# fail
+# no:        740
+# fail
+# no:        741
+# fail
+# no:        742
+# fail
+# no:        743
+# fail
+# no:        744
+# fail
+# no:        745
+# fail
+# no:        746
+# fail
+# no:        747
+# fail
+# no:        748
+# fail
+# no:        749
+# fail
+# no:        750
+# fail
+# no:        751
+# fail
+# no:        752
+# fail
+# no:        753
+# fail
+# no:        754
+# fail
+# no:        755
+# fail
+# no:        756
+# fail
+# no:        757
+# fail
+# no:        758
+# fail
+# no:        759
+# fail
+# no:        760
+# fail
+# no:        761
+# fail
+# no:        762
+# fail
+# no:        763
+# fail
+# no:        764
+# fail
+# no:        765
+# fail
+# no:        766
+# fail
+# no:        767
+# fail
+# no:        768
+# fail
+# no:        769
+# fail
+# no:        770
+# fail
+# no:        771
+# fail
+# no:        772
+# fail
+# no:        773
+# fail
+# no:        774
+# fail
+# no:        775
+# fail
+# no:        776
+# fail
+# no:        777
+# fail
+# no:        778
+# fail
+# no:        779
+# fail
+# no:        780
+# fail
+# no:        781
+# fail
+# no:        782
+# fail
+# no:        783
+# fail
+# no:        784
+# fail
+# no:        785
+# fail
+# no:        786
+# fail
+# no:        787
+# fail
+# no:        788
+# fail
+# no:        789
+# fail
+# no:        790
+# fail
+# no:        791
+# fail
+# no:        792
+# fail
+# no:        793
+# fail
+# no:        794
+# fail
+# no:        795
+# fail
+# no:        796
+# fail
+# no:        797
+# fail
+# no:        798
+# fail
+# no:        799
+# fail
+# no:        800
+# fail
+# no:        801
+# fail
+# no:        802
+# fail
+# no:        803
+# fail
+# no:        804
+# fail
+# no:        805
+# fail
+# no:        806
+# fail
+# no:        807
+# fail
+# no:        808
+# fail
+# no:        809
+# fail
+# no:        810
+# fail
+# no:        811
+# fail
+# no:        812
+# fail
+# no:        813
+# fail
+# no:        814
+# fail
+# no:        815
+# fail
+# no:        816
+# fail
+# no:        817
+# fail
+# no:        818
+# fail
+# no:        819
+# fail
+# no:        820
+# fail
+# no:        821
+# fail
+# no:        822
+# fail
+# no:        823
+# fail
+# no:        824
+# fail
+# no:        825
+# fail
+# no:        826
+# fail
+# no:        827
+# fail
+# no:        828
+# fail
+# no:        829
+# fail
+# no:        830
+# fail
+# no:        831
+# fail
+# no:        832
+# fail
+# no:        833
+# fail
+# no:        834
+# fail
+# no:        835
+# fail
+# no:        836
+# fail
+# no:        837
+# fail
+# no:        838
+# fail
+# no:        839
+# fail
+# no:        840
+# fail
+# no:        841
+# fail
+# no:        842
+# fail
+# no:        843
+# fail
+# no:        844
+# fail
+# no:        845
+# fail
+# no:        846
+# fail
+# no:        847
+# fail
+# no:        848
+# fail
+# no:        849
+# fail
+# no:        850
+# fail
+# no:        851
+# fail
+# no:        852
+# fail
+# no:        853
+# fail
+# no:        854
+# fail
+# no:        855
+# fail
+# no:        856
+# fail
+# no:        857
+# fail
+# no:        858
+# fail
+# no:        859
+# fail
+# no:        860
+# fail
+# no:        861
+# fail
+# no:        862
+# fail
+# no:        863
+# fail
+# no:        864
+# fail
+# no:        865
+# fail
+# no:        866
+# fail
+# no:        867
+# fail
+# no:        868
+# fail
+# no:        869
+# fail
+# no:        870
+# fail
+# no:        871
+# fail
+# no:        872
+# fail
+# no:        873
+# fail
+# no:        874
+# fail
+# no:        875
+# fail
+# no:        876
+# fail
+# no:        877
+# fail
+# no:        878
+# fail
+# no:        879
+# fail
+# no:        880
+# fail
+# no:        881
+# fail
+# no:        882
+# fail
+# no:        883
+# fail
+# no:        884
+# fail
+# no:        885
+# fail
+# no:        886
+# fail
+# no:        887
+# fail
+# no:        888
+# fail
+# no:        889
+# fail
+# no:        890
+# fail
+# no:        891
+# fail
+# no:        892
+# fail
+# no:        893
+# fail
+# no:        894
+# fail
+# no:        895
+# fail
+# no:        896
+# fail
+# no:        897
+# fail
+# no:        898
+# fail
+# no:        899
+# fail
+# no:        900
+# fail
+# no:        901
+# fail
+# no:        902
+# fail
+# no:        903
+# fail
+# no:        904
+# fail
+# no:        905
+# fail
+# no:        906
+# fail
+# no:        907
+# fail
+# no:        908
+# fail
+# no:        909
+# fail
+# no:        910
+# fail
+# no:        911
+# fail
+# no:        912
+# fail
+# no:        913
+# fail
+# no:        914
+# fail
+# no:        915
+# fail
+# no:        916
+# fail
+# no:        917
+# fail
+# no:        918
+# fail
+# no:        919
+# fail
+# no:        920
+# fail
+# no:        921
+# fail
+# no:        922
+# fail
+# no:        923
+# fail
+# no:        924
+# fail
+# no:        925
+# fail
+# no:        926
+# fail
+# no:        927
+# fail
+# no:        928
+# fail
+# no:        929
+# fail
+# no:        930
+# fail
+# no:        931
+# fail
+# no:        932
+# fail
+# no:        933
+# fail
+# no:        934
+# fail
+# no:        935
+# fail
+# no:        936
+# fail
+# no:        937
+# fail
+# no:        938
+# fail
+# no:        939
+# fail
+# no:        940
+# fail
+# no:        941
+# fail
+# no:        942
+# fail
+# no:        943
+# fail
+# no:        944
+# fail
+# no:        945
+# fail
+# no:        946
+# fail
+# no:        947
+# fail
+# no:        948
+# fail
+# no:        949
+# fail
+# no:        950
+# fail
+# no:        951
+# fail
+# no:        952
+# fail
+# no:        953
+# fail
+# no:        954
+# fail
+# no:        955
+# fail
+# no:        956
+# fail
+# no:        957
+# fail
+# no:        958
+# fail
+# no:        959
+# fail
+# no:        960
+# fail
+# no:        961
+# fail
+# no:        962
+# fail
+# no:        963
+# fail
+# no:        964
+# fail
+# no:        965
+# fail
+# no:        966
+# fail
+# no:        967
+# fail
+# no:        968
+# fail
+# no:        969
+# fail
+# no:        970
+# fail
+# no:        971
+# fail
+# no:        972
+# fail
+# no:        973
+# fail
+# no:        974
+# fail
+# no:        975
+# fail
+# no:        976
+# fail
+# no:        977
+# fail
+# no:        978
+# fail
+# no:        979
+# fail
+# no:        980
+# fail
+# no:        981
+# fail
+# no:        982
+# fail
+# no:        983
+# fail
+# no:        984
+# fail
+# no:        985
+# fail
+# no:        986
+# fail
+# no:        987
+# fail
+# no:        988
+# fail
+# no:        989
+# fail
+# no:        990
+# fail
+# no:        991
+# fail
+# no:        992
+# fail
+# no:        993
+# fail
+# no:        994
+# fail
+# no:        995
+# fail
+# no:        996
+# fail
+# no:        997
+# fail
+# no:        998
+# fail
+# no:        999
+# fail
+# no:       1000
+# fail
+# no:       1001
+# fail
+# no:       1002
+# fail
+# no:       1003
+# fail
+# no:       1004
+# fail
+# no:       1005
+# fail
+# no:       1006
+# fail
+# no:       1007
+# yourall fail
+run
+run
+run
+vsim -gui work.adder32_tb
+# End time: 01:03:30 on Dec 22,2025, Elapsed time: 0:02:08
+# Errors: 0, Warnings: 2
+# vsim -gui work.adder32_tb 
+# Start time: 01:03:30 on Dec 22,2025
+# Loading sv_std.std
+# Loading work.adder32_tb
+# Loading work.adder32
+# End time: 01:09:15 on Dec 22,2025, Elapsed time: 0:05:45
+# Errors: 0, Warnings: 0

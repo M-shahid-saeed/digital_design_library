@@ -1,0 +1,1 @@
+c:/intelfpga_lite/24.1std/questa_fse/win64/VisualizerRls/bin/viscom.exe -nolock -quiet -jmem_size 2359296 work.mealy_mancestortb -quiet -auto_acc_if_foreign -work work -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver +acc -allow_unnamed -o _opt -id 1-7470fd1caea3-694a3d0b-32d-1ba8 +__betafsm

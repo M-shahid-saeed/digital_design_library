@@ -1,0 +1,27 @@
+module adder32 (
+    input  logic [31:0] a,
+    input  logic [31:0] b,
+    input  logic        cin,
+    output logic [31:0] sum,
+    output logic        cout
+);
+
+    // Internal carry vector (carry[0] is cin)
+    logic [32:0] carry;
+
+    assign carry[0] = cin;
+
+    genvar i;
+    generate
+        for (i = 0; i < 32; i++) begin : adder_bits
+            assign sum[i]   = a[i] ^ b[i] ^ carry[i];
+            assign carry[i+1] = (a[i] & b[i]) |
+                                (a[i] & carry[i]) |
+                                (b[i] & carry[i]);
+        end
+    endgenerate
+
+    assign cout = carry[32];
+
+endmodule
+

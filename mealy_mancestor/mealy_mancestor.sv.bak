@@ -1,0 +1,49 @@
+module mealy_mancestor(
+input logic clk,
+input logic i,
+input logic rst,
+output logic w);
+typedef enum logic{s=0,s1=1}state_1;
+state_1 s,ns;
+logic clko;        
+ logic locked; 
+pll_down pll_inst (
+		  .refclk(clk),   //  refclk.clk
+		  .rst(rst),      //   reset.reset
+		.outclk_0(clko), // outclk0.clk
+		.locked(locked)    //  locked.export
+	);
+	always_comb begin
+   w=1'b0;
+	case(s) begin
+	s0:
+	if(i)begin
+	ns=s1;
+	w=~i;
+	end
+	else begin
+	ns=s1;
+	w=~i;
+	end
+	s1:
+	if(i) begin
+	ns=s0;
+	w=i;
+	end
+	else begin
+	ns=s0;
+	w=i;
+	end
+	default: ns = s0;
+	end
+	endcase
+	always_ff@(posedge clko or posedge rst)begin
+	if(rst)begin
+	ns<=s0;
+	
+	end
+	else
+	s<=ns;
+	end
+	endmodule
+	

@@ -1,0 +1,47 @@
+|priority_encoder_8to3_parallel_pipe
+clk => out[0]~reg0.CLK
+clk => out[1]~reg0.CLK
+clk => out[2]~reg0.CLK
+clk => valid_df.CLK
+clk => valid_upf.CLK
+clk => out_df[0].CLK
+clk => out_df[1].CLK
+clk => out_df[2].CLK
+clk => out_uf[0].CLK
+clk => out_uf[1].CLK
+clk => out_uf[2].CLK
+ena => valid_df.ENA
+ena => out[0]~reg0.ENA
+ena => out[1]~reg0.ENA
+ena => out[2]~reg0.ENA
+ena => valid_upf.ENA
+ena => out_df[0].ENA
+ena => out_df[1].ENA
+ena => out_df[2].ENA
+ena => out_uf[0].ENA
+ena => out_uf[1].ENA
+ena => out_uf[2].ENA
+in[0] => valid_d.DATAA
+in[1] => valid_d.OUTPUTSELECT
+in[1] => out_d.DATAA
+in[2] => out_d.OUTPUTSELECT
+in[2] => valid_d.OUTPUTSELECT
+in[2] => out_d[1].DATAA
+in[3] => out_d[1].OUTPUTSELECT
+in[3] => out_d[0].OUTPUTSELECT
+in[3] => valid_d.OUTPUTSELECT
+in[4] => valid_up.DATAA
+in[5] => valid_up.OUTPUTSELECT
+in[5] => out_u.DATAA
+in[6] => out_u.OUTPUTSELECT
+in[6] => valid_up.OUTPUTSELECT
+in[6] => out_u[1].DATAA
+in[7] => out_u[2].OUTPUTSELECT
+in[7] => out_u[1].OUTPUTSELECT
+in[7] => out_u[0].OUTPUTSELECT
+in[7] => valid_up.OUTPUTSELECT
+out[0] <= out[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= out[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= out[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+

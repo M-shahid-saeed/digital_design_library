@@ -1,0 +1,529 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dE:/
+vadder
+Z0 !s110 1763967489
+!i10b 1
+!s100 8CiFRA[^Wzfoj;;247jC_2
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IcP^7YaA8d25RP83UI_VYI0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+dE:/
+Z3 w1763967434
+Z4 8E:/pipelineee
+Z5 FE:/pipelineee
+!i122 0
+L0 364 7
+Z6 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z7 !s108 1763967488.000000
+!s107 E:/pipelineee|
+Z8 !s90 -reportprogress|300|-work|work|E:/pipelineee|
+!i113 1
+Z9 o-work work
+Z10 tCvgOpt 0
+vAlu64
+R0
+!i10b 1
+!s100 b6c>I_9dbmf1M[1;cCR4S2
+R1
+IlMj[LFV6?ZgF:IEG@W=FU0
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 718 24
+R6
+r1
+!s85 0
+31
+R7
+Z11 !s107 E:/pipelineee|
+R8
+!i113 1
+R9
+R10
+n@alu64
+valu_control
+R0
+!i10b 1
+!s100 H[Ri3^R_Da@10>9Aed]KV1
+R1
+IBh]N;Ydb[AGiJkfobTj<m0
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 681 36
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+vbranching_unit
+R0
+!i10b 1
+!s100 BN2eQ2TLY2OnXJJ2D9T373
+R1
+I;I:5oMzk4XjlLOIP8JNHz0
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 640 40
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+vCU
+R0
+!i10b 1
+!s100 1W0fJTImb_F602N1F^0>_2
+R1
+I76Qgf:kz_XOblhL2I0eea3
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 140 93
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+n@c@u
+vdata_extractor
+R0
+!i10b 1
+!s100 FdQfALeJE0T2UlnTnZc?43
+R1
+IikH`k[1GPHY2W22mZHFgk3
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 573 26
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+vdata_memory
+R0
+!i10b 1
+!s100 ;;OWiR]4P^IQJ]cJghh1R0
+R1
+I2O[UB6nG=_X`IJH:AhKZb1
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 234 72
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+vEXMEM
+R0
+!i10b 1
+!s100 J<<?D]e7z=0Y^_hnEAkRo2
+R1
+ISW1AikT<[Y<f9N0SYXY6@1
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 500 50
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+n@e@x@m@e@m
+vForwardingUnit
+R0
+!i10b 1
+!s100 DRMZE2cLY1VQZl6gkUdjH3
+R1
+INFB9Olf`zc=SE0E88DoiW2
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 743 50
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+n@forwarding@unit
+vhazard_detection_unit
+R0
+!i10b 1
+!s100 5TZ9hh;JiKifGdHc52m2k1
+R1
+IQEz>FnNYKRZi4VD>2m6VC2
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 551 21
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+vIDEX
+R0
+!i10b 1
+!s100 DJ>`elGH>9B@Ol^<eX45U3
+R1
+I6obj`6biZ0h:HSDoPz7>12
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 372 66
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+n@i@d@e@x
+vIFID
+R0
+!i10b 1
+!s100 V<NF8SLoXZF`^fZ>f>;kX0
+R1
+IXm@eeL1Az9cYRM?DVL^G82
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 439 25
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+n@i@f@i@d
+vinstruction_memory
+R0
+!i10b 1
+!s100 TdklJ`z7Gh>;l]m7Zn1N61
+R1
+I9zW7UZIgb6ag@aX:6HU=K0
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 22 38
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+vMEMWB
+R0
+!i10b 1
+!s100 X^7U3DUn7d`HRACgD:R9a0
+R1
+I>@3QoR68oL43@RznkLKL:0
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 465 33
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+n@m@e@m@w@b
+vParser
+R0
+!i10b 1
+!s100 ^2f3N25eO8C7_@:MWkC252
+R1
+I71JOm9^Taj_OQbQg5lTbG1
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 600 18
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+n@parser
+vpipeline_flush
+R0
+!i10b 1
+!s100 P>f1F9KXIfIco@54Amlbh2
+R1
+IVdcCMB_7Hjj;IUBED[I<a2
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 619 20
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+vprogram_counter
+R0
+!i10b 1
+!s100 b1l<I]:mlD4k<jhe^c:On3
+R1
+I6=0RSOm8UKojScUKPEdak1
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 1 19
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+vregisterFile
+R0
+!i10b 1
+!s100 Z=X8[S2L[koSIdjzOd09`1
+R1
+ISe<:k86IFkBK@<5>GR3?R3
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 61 78
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+nregister@file
+vRISC_V_Processor
+R0
+!i10b 1
+!s100 Q^cgAbM^ElET`^Y0XVQ[=0
+R1
+Izci;EPbhW;R0:4Y88747o2
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 795 334
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+n@r@i@s@c_@v_@processor
+vtb
+R0
+!i10b 1
+!s100 hCAO744K:7SF;<gJ7<>Rk3
+R1
+IFDkjUdAIDYERQ:>>RPBYc1
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 1130 51
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+vThreebyOneMux
+R0
+!i10b 1
+!s100 fzU5Uz]cDOz7Ng]_V@68[1
+R1
+IhBJK3NLZbadDl_ALEMiTE2
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 346 17
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+n@threeby@one@mux
+vtwox1Mux
+R0
+!i10b 1
+!s100 @fe?Z<BCO3RaKnK_[4?S^3
+R1
+IcVUd=YGOO]SjQjLXEHi0A3
+R2
+dE:/
+R3
+R4
+R5
+!i122 0
+L0 333 12
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 1
+R9
+R10
+ntwox1@mux

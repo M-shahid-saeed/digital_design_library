@@ -1,0 +1,424 @@
+# Reading pref.tcl
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 win64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# do mealy_mancestor_run_msim_rtl_verilog.do
+# if ![file isdirectory mealy_mancestor_iputf_libs] {
+# 	file mkdir mealy_mancestor_iputf_libs
+# }
+# 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work rtl_work 
+# Copying c:/intelfpga_lite/24.1std/questa_fse/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+###### Libraries for IPUTF cores 
+###### End libraries for IPUTF cores 
+###### MIF file copy and HDL compilation commands for IPUTF cores 
+# 
+# 
+# vlog "E:/mealy_mancestor/pll_down_sim/pll_down.vo"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 10:57:05 on Dec 23,2025
+# vlog -reportprogress 300 E:/mealy_mancestor/pll_down_sim/pll_down.vo 
+# -- Compiling module pll_down
+# 
+# Top level modules:
+# 	pll_down
+# End time: 10:57:05 on Dec 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -sv -work work +incdir+E:/mealy_mancestor {E:/mealy_mancestor/mealy_mancestor.sv}
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 10:57:05 on Dec 23,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+E:/mealy_mancestor" E:/mealy_mancestor/mealy_mancestor.sv 
+# -- Compiling module mealy_mancestor
+# 
+# Top level modules:
+# 	mealy_mancestor
+# End time: 10:57:05 on Dec 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -sv -work work +incdir+E:/mealy_mancestor {E:/mealy_mancestor/mealy_mancestortb.sv}
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 10:57:05 on Dec 23,2025
+# vlog -reportprogress 300 -sv -work work "+incdir+E:/mealy_mancestor" E:/mealy_mancestor/mealy_mancestortb.sv 
+# -- Compiling module mealy_mancestortb
+# 
+# Top level modules:
+# 	mealy_mancestortb
+# End time: 10:57:05 on Dec 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs="+acc"  mealy_mancestortb
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=""+acc"" mealy_mancestortb 
+# Start time: 10:57:06 on Dec 23,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2685) [TFMPC] - Too few port connections for 'pll_down_altera_pll_altera_pll_i_639'.  Expected 26, found 5.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'zdbfbclk'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'cascade_out'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'extclk_out'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'loaden'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'lvds_clk'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'phout'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'clkbad'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'activeclk'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'reconfig_from_pll'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'phase_done'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'fboutclk'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'cclk'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'adjpllin'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'extswitch'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'reconfig_to_pll'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'cntsel'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'scanclk'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'num_phase_shifts'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'updn'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'phase_en'.
+# ** Warning: E:/mealy_mancestor/pll_down_sim/pll_down.vo(46): (vopt-2718) [TFMPC] - Missing connection for port 'refclk1'.
+# ** Note: (vopt-143) Recognized 1 FSM in module "dps_extra_kick(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=23.
+# Loading sv_std.std
+# Loading work.mealy_mancestortb(fast)
+# Loading work.mealy_mancestor(fast)
+# Loading work.pll_down(fast)
+# Loading altera_lnsim_ver.altera_lnsim_functions(fast)
+# Loading altera_lnsim_ver.altera_pll(fast)
+# Loading altera_lnsim_ver.dps_extra_kick(fast)
+# Loading altera_lnsim_ver.dprio_init(fast)
+# Loading altera_lnsim_ver.altera_generic_pll_functions(fast)
+# Loading altera_lnsim_ver.generic_pll(fast)
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+# Info: =================================================
+# Info:           Generic PLL Summary
+# Info: =================================================
+# Time scale of (mealy_mancestortb.dut.pll_inst.pll_down_altera_pll_altera_pll_i_639.new_model.gpll.no_need_to_gen) is  1ps /  1ps
+# Info: hierarchical_name = mealy_mancestortb.dut.pll_inst.pll_down_altera_pll_altera_pll_i_639.new_model.gpll.no_need_to_gen
+# Info: reference_clock_frequency = 20.0 MHz
+# Info: output_clock_frequency = 10 MHZ
+# Info: phase_shift = 0 ps
+# Info: duty_cycle = 50
+# Info: sim_additional_refclk_cycles_to_lock = 0
+# Info: output_clock_high_period = 50000.000000
+# Info: output_clock_low_period = 50000.000000
+# Checking Manchester Transitions...
+# Final Result: PASS = 2, FAIL = 2
+# ** Note: $finish    : E:/mealy_mancestor/mealy_mancestortb.sv(61)
+#    Time: 805 ns  Iteration: 0  Instance: /mealy_mancestortb
+# 1
+# Break in Module mealy_mancestortb at E:/mealy_mancestor/mealy_mancestortb.sv line 61
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+vlog -reportprogress 300 -work work mealy_mancestor.sv mealy_mancestortb.sv
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 11:12:20 on Dec 23,2025
+# vlog -reportprogress 300 -work work mealy_mancestor.sv mealy_mancestortb.sv 
+# ** Error: (vlog-7) Failed to open design unit file "mealy_mancestor.sv" in read mode.
+# No such file or directory. (errno = ENOENT)
+# End time: 11:12:21 on Dec 23,2025, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+# c:/intelfpga_lite/24.1std/questa_fse/win64/vlog failed.
+cd E:/mealy_mancestor
+# Cannot change directory while a simulation is in progress.
+# Use the "quit -sim" command to unload the design first.
+quit -sim
+# End time: 11:30:21 on Dec 23,2025, Elapsed time: 0:33:15
+# Errors: 0, Warnings: 23
+cd E:/mealy_mancestor
+# reading c:/intelfpga_lite/24.1std/questa_fse/win64/../modelsim.ini
+vlog -reportprogress 300 -work work mealy_mancestor.sv mealy_mancestortb.sv
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 11:30:28 on Dec 23,2025
+# vlog -reportprogress 300 -work work mealy_mancestor.sv mealy_mancestortb.sv 
+# -- Compiling module mealy_mancestor
+# -- Compiling module mealy_mancestortb
+# 
+# Top level modules:
+# 	mealy_mancestortb
+# End time: 11:30:29 on Dec 23,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=\"+acc\" work.mealy_mancestortb
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=""+acc"" work.mealy_mancestortb 
+# Start time: 11:30:48 on Dec 23,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Error (suppressible): (vopt-19) Failed to access library 'rtl_work' at "rtl_work".
+# No such file or directory. (errno = ENOENT)
+# ** Error (suppressible): (vopt-19) Failed to access library 'rtl_work' at "rtl_work".
+# No such file or directory. (errno = ENOENT)
+# ** Error (suppressible): (vopt-19) Failed to access library 'rtl_work' at "rtl_work".
+# No such file or directory. (errno = ENOENT)
+# ** Warning: mealy_mancestortb.sv(1): (vopt-2669) Unable to find library 'rtl_work'.
+# ** Error (suppressible): (vopt-19) Failed to access library 'rtl_work' at "rtl_work".
+# No such file or directory. (errno = ENOENT)
+# ** Error (suppressible): (vopt-19) Failed to access library 'rtl_work' at "rtl_work".
+# No such file or directory. (errno = ENOENT)
+# ** Error (suppressible): (vopt-19) Failed to access library 'rtl_work' at "rtl_work".
+# No such file or directory. (errno = ENOENT)
+# ** Warning: mealy_mancestor.sv(1): (vopt-2669) Unable to find library 'rtl_work'.
+# ** Error: mealy_mancestor.sv(14): Module 'pll_down' is not defined.
+#  For instance 'pll_inst' at path 'mealy_mancestortb.dut'
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=7, Warnings=3.
+# Error loading design
+# End time: 11:30:50 on Dec 23,2025, Elapsed time: 0:00:02
+# Errors: 7, Warnings: 3
+vlog -reportprogress 300 -work work E:/mealy_mancestor/mealy_mancestor.sv
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 11:31:15 on Dec 23,2025
+# vlog -reportprogress 300 -work work E:/mealy_mancestor/mealy_mancestor.sv 
+# -- Compiling module mealy_mancestor
+# 
+# Top level modules:
+# 	mealy_mancestor
+# End time: 11:31:16 on Dec 23,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work E:/mealy_mancestor/mealy_mancestortb.sv
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 11:31:16 on Dec 23,2025
+# vlog -reportprogress 300 -work work E:/mealy_mancestor/mealy_mancestortb.sv 
+# -- Compiling module mealy_mancestortb
+# 
+# Top level modules:
+# 	mealy_mancestortb
+# End time: 11:31:16 on Dec 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work E:/mealy_mancestor/pll_down.v
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 11:31:16 on Dec 23,2025
+# vlog -reportprogress 300 -work work E:/mealy_mancestor/pll_down.v 
+# -- Compiling module pll_down
+# 
+# Top level modules:
+# 	pll_down
+# End time: 11:31:16 on Dec 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=\"+acc\" work.mealy_mancestortb
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=""+acc"" work.mealy_mancestortb 
+# Start time: 11:31:28 on Dec 23,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Error (suppressible): (vopt-19) Failed to access library 'rtl_work' at "rtl_work".
+# No such file or directory. (errno = ENOENT)
+# ** Error (suppressible): (vopt-19) Failed to access library 'rtl_work' at "rtl_work".
+# No such file or directory. (errno = ENOENT)
+# ** Error (suppressible): (vopt-19) Failed to access library 'rtl_work' at "rtl_work".
+# No such file or directory. (errno = ENOENT)
+# ** Warning: E:/mealy_mancestor/mealy_mancestortb.sv(1): (vopt-2669) Unable to find library 'rtl_work'.
+# ** Error (suppressible): (vopt-19) Failed to access library 'rtl_work' at "rtl_work".
+# No such file or directory. (errno = ENOENT)
+# ** Error (suppressible): (vopt-19) Failed to access library 'rtl_work' at "rtl_work".
+# No such file or directory. (errno = ENOENT)
+# ** Error (suppressible): (vopt-19) Failed to access library 'rtl_work' at "rtl_work".
+# No such file or directory. (errno = ENOENT)
+# ** Warning: E:/mealy_mancestor/mealy_mancestor.sv(1): (vopt-2669) Unable to find library 'rtl_work'.
+# ** Error (suppressible): (vopt-19) Failed to access library 'rtl_work' at "rtl_work".
+# No such file or directory. (errno = ENOENT)
+# ** Error (suppressible): (vopt-19) Failed to access library 'rtl_work' at "rtl_work".
+# No such file or directory. (errno = ENOENT)
+# ** Error (suppressible): (vopt-19) Failed to access library 'rtl_work' at "rtl_work".
+# No such file or directory. (errno = ENOENT)
+# ** Warning: E:/mealy_mancestor/pll_down.v(1): (vopt-2669) Unable to find library 'rtl_work'.
+# ** Error: E:/mealy_mancestor/pll_down.v(15): Module 'pll_down_0002' is not defined.
+#  For instance 'pll_down_inst' at path 'mealy_mancestortb.dut.pll_inst'
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=10, Warnings=4.
+# Error loading design
+# End time: 11:31:29 on Dec 23,2025, Elapsed time: 0:00:01
+# Errors: 10, Warnings: 4
+vlib work
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+vmap rtl_work work
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap rtl_work work 
+# Copying c:/intelfpga_lite/24.1std/questa_fse/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+vlog -work work +acc E:/mealy_mancestor/*.sv E:/mealy_mancestor/*.v
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 11:42:58 on Dec 23,2025
+# vlog -reportprogress 300 -work work "+acc" E:/mealy_mancestor/mealy_mancestor.sv E:/mealy_mancestor/mealy_mancestortb.sv E:/mealy_mancestor/pll_down.v 
+# -- Compiling module mealy_mancestor
+# -- Compiling module mealy_mancestortb
+# -- Compiling module pll_down
+# 
+# Top level modules:
+# 	mealy_mancestortb
+# End time: 11:42:58 on Dec 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=\"+acc\" work.mealy_mancestortb
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=""+acc"" work.mealy_mancestortb 
+# Start time: 11:44:40 on Dec 23,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Error: E:/mealy_mancestor/pll_down.v(15): Module 'pll_down_0002' is not defined.
+#  For instance 'pll_down_inst' at path 'mealy_mancestortb.dut.pll_inst'
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=1.
+# Error loading design
+# End time: 11:44:41 on Dec 23,2025, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 1
+vlog -reportprogress 300 -work work E:/mealy_mancestor/mealy_mancestor.sv
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 11:50:44 on Dec 23,2025
+# vlog -reportprogress 300 -work work E:/mealy_mancestor/mealy_mancestor.sv 
+# -- Compiling module mealy_mancestor
+# 
+# Top level modules:
+# 	mealy_mancestor
+# End time: 11:50:44 on Dec 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work E:/mealy_mancestor/mealy_mancestortb.sv
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 11:50:44 on Dec 23,2025
+# vlog -reportprogress 300 -work work E:/mealy_mancestor/mealy_mancestortb.sv 
+# -- Compiling module mealy_mancestortb
+# 
+# Top level modules:
+# 	mealy_mancestortb
+# End time: 11:50:45 on Dec 23,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vlog -reportprogress 300 -work work E:/mealy_mancestor/pll_down.v
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 11:50:45 on Dec 23,2025
+# vlog -reportprogress 300 -work work E:/mealy_mancestor/pll_down.v 
+# -- Compiling module pll_down
+# 
+# Top level modules:
+# 	pll_down
+# End time: 11:50:45 on Dec 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=\"+acc\" work.mealy_mancestortb
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=""+acc"" work.mealy_mancestortb 
+# Start time: 11:50:58 on Dec 23,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Error: E:/mealy_mancestor/pll_down.v(15): Module 'pll_down_0002' is not defined.
+#  For instance 'pll_down_inst' at path 'mealy_mancestortb.dut.pll_inst'
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=1.
+# Error loading design
+# End time: 11:50:59 on Dec 23,2025, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 1
+vlog E:/mealy_mancestor/pll_down/*.v
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 11:55:59 on Dec 23,2025
+# vlog -reportprogress 300 E:/mealy_mancestor/pll_down/pll_down_0002.v 
+# -- Compiling module pll_down_0002
+# 
+# Top level modules:
+# 	pll_down_0002
+# End time: 11:55:59 on Dec 23,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -voptargs="+acc" work.mealy_mancestortb
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -voptargs=""+acc"" work.mealy_mancestortb 
+# Start time: 11:56:11 on Dec 23,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-143) Recognized 1 FSM in module "dps_extra_kick(fast)".
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2685) [TFMPC] - Too few port connections for 'altera_pll_i'.  Expected 26, found 6.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'zdbfbclk'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'cascade_out'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'extclk_out'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'loaden'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'lvds_clk'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'phout'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'clkbad'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'activeclk'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'reconfig_from_pll'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'phase_done'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'cclk'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'adjpllin'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'extswitch'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'reconfig_to_pll'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'cntsel'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'scanclk'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'num_phase_shifts'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'updn'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'phase_en'.
+# ** Warning: E:/mealy_mancestor/pll_down/pll_down_0002.v(78): (vopt-2718) [TFMPC] - Missing connection for port 'refclk1'.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=22.
+# Loading sv_std.std
+# Loading work.mealy_mancestortb(fast)
+# Loading work.mealy_mancestor(fast)
+# Loading work.pll_down(fast)
+# Loading work.pll_down_0002(fast)
+# Loading altera_lnsim_ver.altera_lnsim_functions(fast)
+# Loading altera_lnsim_ver.altera_pll(fast)
+# Loading altera_lnsim_ver.dps_extra_kick(fast)
+# Loading altera_lnsim_ver.dprio_init(fast)
+# Loading altera_lnsim_ver.altera_generic_pll_functions(fast)
+# Loading altera_lnsim_ver.generic_pll(fast)
+add wave -position insertpoint sim:/mealy_mancestortb/*
+run
+# Info: =================================================
+# Info:           Generic PLL Summary
+# Info: =================================================
+# Time scale of (mealy_mancestortb.dut.pll_inst.pll_down_inst.altera_pll_i.new_model.gpll.no_need_to_gen) is  1ps /  1ps
+# Info: hierarchical_name = mealy_mancestortb.dut.pll_inst.pll_down_inst.altera_pll_i.new_model.gpll.no_need_to_gen
+# Info: reference_clock_frequency = 20.0 MHz
+# Info: output_clock_frequency = 10 MHZ
+# Info: phase_shift = 0 ps
+# Info: duty_cycle = 50
+# Info: sim_additional_refclk_cycles_to_lock = 0
+# Info: output_clock_high_period = 50000.000000
+# Info: output_clock_low_period = 50000.000000
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+# Checking Manchester Transitions...
+run
+run
+run
+# Final Result: PASS = 2, FAIL = 2
+# ** Note: $finish    : E:/mealy_mancestor/mealy_mancestortb.sv(61)
+#    Time: 805 ns  Iteration: 0  Instance: /mealy_mancestortb
+# 1
+# Break in Module mealy_mancestortb at E:/mealy_mancestor/mealy_mancestortb.sv line 61
+# End time: 13:38:55 on Dec 23,2025, Elapsed time: 1:42:44
+# Errors: 0, Warnings: 22

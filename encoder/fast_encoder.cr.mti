@@ -1,0 +1,8 @@
+{E:/work/ priority_encoder_8to3_parallel_pipe.sv} {1 {vlog -work work -sv -stats=none {E:/work/ priority_encoder_8to3_parallel_pipe.sv}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module priority_encoder_8to3_parallel_pipe
+
+Top level modules:
+	priority_encoder_8to3_parallel_pipe
+
+} {} {}}
